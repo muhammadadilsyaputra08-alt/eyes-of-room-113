@@ -100,7 +100,7 @@
     },
     "logic.js": {
       "purpose": "ATURAN deklaratif: unlock lokasi, RULES hotspot, GOALS bab, SUPPORTS, VERDICTS, TIMELINE, FINAL, ending, DOCS",
-      "lines": 253,
+      "lines": 264,
       "imports": [
         "core.js"
       ],

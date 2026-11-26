@@ -29,7 +29,7 @@ export const UI = {
     $('#scene').addEventListener('click', e => {
       if (this.busy()) return;
       const p = Scene.toNative(e); const h = Scene.hit(p.x, p.y);
-      if (h) G.interact(h);
+      if (h) G.interact(h); else this.toast('Tidak ada apa-apa di sini. Tekan ◎ untuk melihat area ketuk.', null, 1800);
     });
     addEventListener('keydown', e => {
       if (e.key === 'Escape') { if (this.narr) this.narr.finish(); else this.closeTop(); }

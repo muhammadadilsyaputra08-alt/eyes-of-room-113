@@ -59,13 +59,24 @@ export const MOVES = {
   'corridor_1f.door_101': 'room_101', 'corridor_1f.door_102': 'room_102',
   'corridor_1f.door_103': 'room_103', 'corridor_1f.door_104': 'room_104',
   'basement.stairs_up': 'corridor_1f',
+  'exterior_night.front_door': 'lobby', 'exterior_night.side_path': 'backyard',
   'backyard.back_door': 'corridor_1f', 'backyard.fence_gap': 'exterior'
 };
 // hotspot tambahan (tidak ada di paket aset)
 export const EXTRA_HOTSPOTS = {
+  exterior: [
+    { id: 'front_door', rect: [144, 118, 25, 34], label: 'Pintu depan Ashwood', type: 'move' },
+    { id: 'window_113', rect: [153, 77, 16, 17], label: 'Jendela dipapani', type: 'inspect' },
+    { id: 'notice_board', rect: [96, 97, 31, 13], label: 'Papan pengumuman', type: 'inspect' },
+    { id: 'side_path', rect: [2, 140, 34, 36], label: 'Jalan setapak ke belakang', type: 'move' }
+  ],
   corridor_1f: [{ id: 'carpet', rect: [96, 148, 70, 26], label: 'Ujung karpet menggembung', type: 'item' }]
 };
 export const EXTRA_TEXT = {
+  'exterior_night.front_door': { text: 'Pintu kayu tua Ashwood Residence. Engselnya berkarat, tapi tidak terkunci.' },
+  'exterior_night.window_113': { text: 'Satu jendela lantai dua dipapani dari dalam. Di sela papan, tampak cahaya cyan samar yang berdenyut pelan.' },
+  'exterior_night.notice_board': { text: 'Papan pengumuman: "Dilarang mendekati kamar 113. Pengelola tidak bertanggung jawab." Tintanya baru, kertasnya sangat tua.' },
+  'exterior_night.side_path': { text: 'Jalan setapak gelap menuju halaman belakang.' },
   'corridor_1f.carpet': { text: 'Ujung karpet menggembung. Di bawahnya terselip kunci kuningan kecil berukir bunga — jatuh dari saku seseorang, atau sengaja disembunyikan.', gives_item: 'item_old_brass_key' }
 };
 export const ITEM_EV = { item_broken_watch: 'ev_broken_watch_time' };
