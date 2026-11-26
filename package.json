@@ -1,0 +1,22 @@
+{
+  "name": "eyes-of-room-113",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eyes of Room 113 - Android (Capacitor)",
+  "scripts": {
+    "map": "node scripts/gen-map.mjs",
+    "map:check": "node scripts/gen-map.mjs --check",
+    "verify": "node scripts/verify.mjs",
+    "serve": "python3 -m http.server 8123 --directory web",
+    "android:add": "npx cap add android && node scripts/patch-android.mjs",
+    "android:sync": "npx cap sync android && node scripts/patch-android.mjs",
+    "android:debug": "npm run android:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

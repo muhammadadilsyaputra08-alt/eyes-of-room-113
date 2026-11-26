@@ -1,0 +1,27 @@
+[
+ {
+  "asset": "end_wrong_conclusion",
+  "title": "The Wrong Conclusion",
+  "epilogue": "Anda menyerahkan nama yang salah. Orang yang tak bersalah kehilangan segalanya. Mata di Kamar 113 tetap terbuka, dan melihat Anda pergi."
+ },
+ {
+  "asset": "end_closed_case",
+  "title": "The Closed Case",
+  "epilogue": "Kasus ditutup dengan sebagian kebenaran. Elena tak pernah ditemukan. Di laci Anda, kunci 105 masih hangat."
+ },
+ {
+  "asset": "end_truth_revealed",
+  "title": "The Truth Revealed",
+  "epilogue": "Rahasia Kamar 113 terbongkar. Arthur diadili. Tapi laporan akhir mencatat satu hal yang tidak bisa dijelaskan siapa pun."
+ },
+ {
+  "asset": "end_unseen_witness",
+  "title": "The Unseen Witness",
+  "epilogue": "Elena ditemukan hidup. Pesan pertama yang memanggil nama Anda tetap tanpa pengirim. Kaset itu masih berputar."
+ },
+ {
+  "asset": "end_eyes_never_close",
+  "title": "The Eyes Never Close",
+  "epilogue": "Foto lama di basement memperlihatkan Arthur bersama seseorang yang wajahnya sama dengan Elena, puluhan tahun sebelum ia lahir. Mata itu tak pernah menutup."
+ }
+]

@@ -1,0 +1,6 @@
+node_modules/
+android/
+*.keystore
+*.jks
+tests/shots/
+__pycache__/

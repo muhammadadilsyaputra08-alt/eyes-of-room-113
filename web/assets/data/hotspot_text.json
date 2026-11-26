@@ -1,0 +1,566 @@
+{
+ "note": "Teks deskripsi tiap hotspot. gives_item / gives_evidence merujuk ke items.json / evidence.json. Isi bisa diedit tanpa mengubah aset.",
+ "entries": [
+  {
+   "scene": "bg_lobby",
+   "id": "front_desk",
+   "text": "Meja resepsi kayu yang catnya mengelupas. Ada bekas lingkaran gelas dan satu buku kecil yang selalu dibawa Arthur."
+  },
+  {
+   "scene": "bg_lobby",
+   "id": "room_register",
+   "text": "Buku daftar penghuni. Kamar 101–112 terisi rapi dengan tulisan tangan. Kamar 113 tidak ada. Kamar 105 dicoret tebal.",
+   "gives_item": "item_room_register",
+   "gives_evidence": "ev_register_no113"
+  },
+  {
+   "scene": "bg_lobby",
+   "id": "service_bell",
+   "text": "Bel kuningan. Nadanya sumbang, seperti sudah lama tak ada yang menjawab."
+  },
+  {
+   "scene": "bg_lobby",
+   "id": "mailboxes",
+   "text": "Kotak surat 101–112. Satu kotak penuh surat yang sampulnya sudah menguning, tanpa nama."
+  },
+  {
+   "scene": "bg_lobby",
+   "id": "wall_clock",
+   "text": "Jam dinding berhenti di pukul 21.30. Detik terakhir terasa terlalu kebetulan.",
+   "gives_evidence": "ev_clock_2130"
+  },
+  {
+   "scene": "bg_lobby",
+   "id": "stairs_up",
+   "text": "Tangga ke lantai dua. Lampu di atas berkedip pelan."
+  },
+  {
+   "scene": "bg_lobby",
+   "id": "framed_notice",
+   "text": "Pengumuman usang: 'Dilarang mendekati kamar 113. Atas perintah pengelola.'",
+   "gives_evidence": "ev_notice_113"
+  },
+  {
+   "scene": "bg_corridor_2f",
+   "id": "door_113",
+   "text": "Kamar 113. Pintunya dipaku papan dari luar. Di celah bawah ada cahaya tipis kehijauan yang tidak mungkin berasal dari lampu koridor.",
+   "gives_evidence": "ev_door_113"
+  },
+  {
+   "scene": "bg_corridor_2f",
+   "id": "door_112",
+   "text": "Kamar 112. Kosong, tidak ada suara. Gagang pintunya berdebu."
+  },
+  {
+   "scene": "bg_corridor_2f",
+   "id": "door_108",
+   "text": "Kamar 108. Terkunci. Dari dalam tercium bau lembap."
+  },
+  {
+   "scene": "bg_corridor_2f",
+   "id": "door_105",
+   "text": "Pintu lantai dua. Terkunci."
+  },
+  {
+   "scene": "bg_corridor_1f",
+   "id": "door_101",
+   "text": "Kamar 101, milik Evelyn Cross. Lubang intip di pintunya sedikit lebih terang dari seharusnya."
+  },
+  {
+   "scene": "bg_corridor_1f",
+   "id": "door_102",
+   "text": "Kamar 102, milik Daniel Price. Dari bawah pintu terdengar dengung kipas komputer."
+  },
+  {
+   "scene": "bg_corridor_1f",
+   "id": "door_103",
+   "text": "Kamar 103, milik Victor Hale. Bau alkohol menembus sampai ke koridor."
+  },
+  {
+   "scene": "bg_corridor_1f",
+   "id": "door_104",
+   "text": "Kamar 104, milik Marcus Reed. Terkunci. Banyak bekas goresan di sekitar gembok."
+  },
+  {
+   "scene": "bg_corridor_1f",
+   "id": "door_105",
+   "text": "Kamar 105. Tidak tercatat di daftar penghuni, tetapi lantai di depannya baru disapu.",
+   "gives_evidence": "ev_door_105"
+  },
+  {
+   "scene": "bg_corridor_1f",
+   "id": "basement_door",
+   "text": "Pintu baja ke basement. Dirantai, gemboknya berkarat. Butuh kunci."
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "bottle_table",
+   "text": "Botol bir kosong dan satu gelas. Isinya sudah lama menguap.",
+   "gives_evidence": "ev_bottles"
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "bottle_floor",
+   "text": "Botol yang disembunyikan di bawah meja. Victor jelas tidak ingin ada yang melihat ini."
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "calendar",
+   "text": "Kalender dengan satu tanggal dilingkari merah dan dicoret. Tanggal itu sama dengan malam Elena menghilang.",
+   "gives_evidence": "ev_calendar_circle"
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "radio",
+   "text": "Radio tua. Saat dinyalakan, terdengar siaran berita tentang seorang gadis yang hilang di sekitar Ashwood.",
+   "gives_evidence": "ev_radio_news"
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "photo_back",
+   "text": "Foto keluarga yang dibalik. Di belakangnya tertulis: 'Aku dengar suaranya lagi.'",
+   "gives_evidence": "ev_photo_back_text"
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "dresser_drawer",
+   "text": "Laci terkunci. Lubang kuncinya berkilau; sering dibuka."
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "muddy_shoes",
+   "text": "Sepatu dengan noda tanah segar di solnya. Tanah itu sama dengan tanah di halaman belakang.",
+   "gives_evidence": "ev_muddy_shoes"
+  },
+  {
+   "scene": "bg_victor_room",
+   "id": "paper_under_rug",
+   "text": "Kertas kecil terselip di bawah karpet: deretan angka yang dicoret-coret.",
+   "gives_item": "item_code_paper"
+  },
+  {
+   "scene": "bg_basement",
+   "id": "eye_symbol_wall",
+   "text": "Simbol mata dicat di dinding bata. Pupilnya berbentuk celah vertikal. Cat itu tidak setua dinding.",
+   "gives_evidence": "ev_eye_slit"
+  },
+  {
+   "scene": "bg_basement",
+   "id": "boiler_valve",
+   "text": "Katup boiler. Dilas ulang, tanda ada yang mengutak-atiknya baru-baru ini."
+  },
+  {
+   "scene": "bg_basement",
+   "id": "crates",
+   "text": "Peti-peti kayu berisi barang lama penghuni. Satu peti berlabel 'Rumah Sakit — Arsip B'.",
+   "gives_evidence": "ev_hospital_crate"
+  },
+  {
+   "scene": "bg_basement",
+   "id": "puddle",
+   "text": "Genangan air yang tidak surut. Di dasarnya ada serpihan kaca."
+  },
+  {
+   "scene": "bg_basement",
+   "id": "stairs_up",
+   "text": "Tangga kembali ke lobi."
+  },
+  {
+   "scene": "bg_room113",
+   "id": "photo_wall",
+   "text": "Dinding penuh foto penghuni dari berbagai tahun, dihubungkan benang merah. Ada foto Anda yang baru dipasang. Anda tidak ingat pernah difoto.",
+   "gives_evidence": "ev_observation_wall"
+  },
+  {
+   "scene": "bg_room113",
+   "id": "peephole",
+   "text": "Lubang kecil di dinding menghadap koridor. Dari sini seluruh pintu penghuni terlihat jelas.",
+   "gives_evidence": "ev_peephole_113"
+  },
+  {
+   "scene": "bg_room113",
+   "id": "tape_recorder",
+   "text": "Tape recorder tua. Pitanya berhenti di tengah. Butuh kaset.",
+   "gives_item": "item_tape_recorder"
+  },
+  {
+   "scene": "bg_room113",
+   "id": "notebooks",
+   "text": "Buku catatan pengamatan: jam, nama, kebiasaan. Tulisan tangan Arthur.",
+   "gives_item": "item_arthur_notebook",
+   "gives_evidence": "ev_observation_notes"
+  },
+  {
+   "scene": "bg_room113",
+   "id": "elena_scarf",
+   "text": "Syal merah yang tersampir di kursi. Wangi sabun masih tersisa. Milik Elena.",
+   "gives_evidence": "ev_scarf_elena"
+  },
+  {
+   "scene": "bg_room113",
+   "id": "archive_box",
+   "text": "Kotak arsip dengan empat lubang berbentuk mata. Butuh kombinasi.",
+   "puzzle": "puzzle_eye_combo"
+  },
+  {
+   "scene": "bg_room113",
+   "id": "boarded_window",
+   "text": "Jendela dipapani dari dalam, bukan dari luar. Seseorang ingin tempat ini tetap gelap."
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "washer_1",
+   "text": "Mesin cuci kosong. Di dalamnya ada bau sabun murah dan sesuatu yang manis."
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "washer_2_open",
+   "text": "Pintu mesin cuci terbuka. Terselip di sela karet: sobekan foto.",
+   "gives_item": "item_torn_photo_b"
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "washer_3",
+   "text": "Mesin cuci mati. Tulisan 'RUSAK' di kertas, tulisan Daniel."
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "hanging_clothes",
+   "text": "Pakaian di jemuran. Satu jaket besar masih lembap, padahal tak ada yang menjemur malam ini.",
+   "gives_evidence": "ev_wet_jacket"
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "laundry_basket",
+   "text": "Keranjang cucian. Nama 'Victor' di label, tetapi isinya pakaian perempuan."
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "sink",
+   "text": "Wastafel dengan kran bocor. Ada noda tanah di pinggirannya."
+  },
+  {
+   "scene": "bg_laundry",
+   "id": "floor_drain",
+   "text": "Saluran lantai. Ada kancing logam tersangkut di jeruji."
+  },
+  {
+   "scene": "bg_backyard",
+   "id": "back_door",
+   "text": "Pintu belakang bangunan. Engselnya baru diminyaki."
+  },
+  {
+   "scene": "bg_backyard",
+   "id": "fresh_mound",
+   "text": "Tanah gembur bekas digali. Di tepinya, sebuah jam tangan retak terselip.",
+   "gives_item": "item_broken_watch",
+   "gives_evidence": "ev_fresh_mound"
+  },
+  {
+   "scene": "bg_backyard",
+   "id": "footprints",
+   "text": "Jejak sepatu menuju pagar. Dua pasang; satu lebih kecil dan lebih ringan.",
+   "gives_evidence": "ev_footprints"
+  },
+  {
+   "scene": "bg_backyard",
+   "id": "fence_gap",
+   "text": "Celah di pagar. Cukup lebar untuk satu orang menyelinap keluar."
+  },
+  {
+   "scene": "bg_backyard",
+   "id": "trash_cans",
+   "text": "Tong sampah. Di antara kantong, ada kunci berkarat.",
+   "gives_item": "item_rusty_key"
+  },
+  {
+   "scene": "bg_admin_office",
+   "id": "key_board",
+   "text": "Papan kunci tiap kamar. Kunci kamar 105 hilang. Bekas gantungannya bersih, bukan berdebu.",
+   "gives_evidence": "ev_key_missing"
+  },
+  {
+   "scene": "bg_admin_office",
+   "id": "filing_cabinet",
+   "text": "Lemari arsip penyewa. Terkunci dengan kombinasi.",
+   "puzzle": "puzzle_combo_cabinet"
+  },
+  {
+   "scene": "bg_admin_office",
+   "id": "desk_ledger",
+   "text": "Buku besar penyewa. Satu baris menyebut 'E. Voss' dengan tinta lebih baru dari yang lain.",
+   "gives_evidence": "ev_admin_elena"
+  },
+  {
+   "scene": "bg_admin_office",
+   "id": "typewriter",
+   "text": "Mesin tik. Pita tintanya masih basah; seseorang mengetik pagi ini."
+  },
+  {
+   "scene": "bg_admin_office",
+   "id": "desk_drawer",
+   "text": "Laci meja. Di dalamnya catatan perawatan gedung.",
+   "gives_item": "item_maintenance_note"
+  },
+  {
+   "scene": "bg_admin_office",
+   "id": "window_blinds",
+   "text": "Jendela dengan kerai. Dari sini terlihat halaman belakang."
+  },
+  {
+   "scene": "bg_storage_room",
+   "id": "shelves",
+   "text": "Rak dengan kotak-kotak berlabel tahun. Kotak tahun-tahun tertentu hilang."
+  },
+  {
+   "scene": "bg_storage_room",
+   "id": "covered_furniture",
+   "text": "Perabot ditutup kain. Di bawahnya ada sobekan foto, terselip di kursi.",
+   "gives_item": "item_torn_photo_a"
+  },
+  {
+   "scene": "bg_storage_room",
+   "id": "stacked_paintings",
+   "text": "Lukisan yang ditumpuk menghadap dinding. Salah satunya menampilkan seseorang berdiri di depan gedung ini bertahun-tahun lalu.",
+   "gives_evidence": "ev_old_painting"
+  },
+  {
+   "scene": "bg_storage_room",
+   "id": "locked_trunk",
+   "text": "Peti terkunci dengan gembok lama."
+  },
+  {
+   "scene": "bg_marcus_room",
+   "id": "door_locks",
+   "text": "Pintu dengan empat gembok dan rantai. Semuanya dipasang dari dalam."
+  },
+  {
+   "scene": "bg_marcus_room",
+   "id": "tally_wall",
+   "text": "Goresan hitungan di dinding: puluhan kelompok lima. Ia menghitung sesuatu sejak lama.",
+   "gives_evidence": "ev_marcus_tally"
+  },
+  {
+   "scene": "bg_marcus_room",
+   "id": "footlocker",
+   "text": "Peti pakaian terkunci."
+  },
+  {
+   "scene": "bg_marcus_room",
+   "id": "cot",
+   "text": "Dipan sempit dengan selimut abu-abu terlipat rapi seperti di penjara."
+  },
+  {
+   "scene": "bg_marcus_room",
+   "id": "letter_floor",
+   "text": "Surat resmi: hasil sidang pembebasan bersyarat.",
+   "gives_evidence": "ev_marcus_parole"
+  },
+  {
+   "scene": "bg_marcus_room",
+   "id": "small_photo",
+   "text": "Foto kecil seorang anak. Wajahnya dicoret, lalu dihapus."
+  },
+  {
+   "scene": "bg_evelyn_room",
+   "id": "newspaper_stacks",
+   "text": "Tumpukan koran lama. Satu kliping tentang gadis hilang diberi lingkaran tinta, tanggalnya sebelum laporan resmi.",
+   "gives_evidence": "ev_newspaper_clip"
+  },
+  {
+   "scene": "bg_evelyn_room",
+   "id": "peephole_door",
+   "text": "Lubang intip di pintu. Ada kursi persis di depannya, bantalnya melesak dalam.",
+   "gives_evidence": "ev_peephole_log"
+  },
+  {
+   "scene": "bg_evelyn_room",
+   "id": "tilted_painting",
+   "text": "Lukisan miring. Di baliknya, simbol mata dengan pupil silang digores di dinding.",
+   "gives_evidence": "ev_eye_cross"
+  },
+  {
+   "scene": "bg_evelyn_room",
+   "id": "rocking_chair",
+   "text": "Kursi goyang dengan syal biru. Di sandarannya terselip catatan jam keluar-masuk penghuni."
+  },
+  {
+   "scene": "bg_evelyn_room",
+   "id": "tea_table",
+   "text": "Meja teh dengan dua cangkir. Satu masih hangat.",
+   "gives_evidence": "ev_two_cups"
+  },
+  {
+   "scene": "bg_evelyn_room",
+   "id": "wall_clock",
+   "text": "Jam dinding yang berdetak terlalu keras di ruangan yang sunyi."
+  },
+  {
+   "scene": "bg_daniel_room",
+   "id": "cctv_monitors",
+   "text": "Tiga monitor rekaman CCTV. Satu rekaman 21.45 memperlihatkan seseorang berpakaian gelap keluar lewat pintu belakang.",
+   "gives_evidence": "ev_cctv_2145"
+  },
+  {
+   "scene": "bg_daniel_room",
+   "id": "hard_drives",
+   "text": "Tumpukan harddisk berlabel tanggal. Satu kaset kecil terselip di sampingnya.",
+   "gives_item": "item_cassette_tape"
+  },
+  {
+   "scene": "bg_daniel_room",
+   "id": "pc_tower",
+   "text": "Komputer tower. Log sistem menunjukkan beberapa berkas dihapus manual.",
+   "gives_evidence": "ev_cctv_deleted"
+  },
+  {
+   "scene": "bg_daniel_room",
+   "id": "desk_drawer",
+   "text": "Laci meja. Terkunci."
+  },
+  {
+   "scene": "bg_daniel_room",
+   "id": "unmade_bed",
+   "text": "Kasur berantakan, kaleng energi di mana-mana. Orang ini jarang tidur."
+  },
+  {
+   "scene": "bg_daniel_room",
+   "id": "headset",
+   "text": "Headset dengan kabel dililit rapi. Hanya benda ini yang tertata di kamar."
+  },
+  {
+   "scene": "bg_arthur_quarters",
+   "id": "small_notebook",
+   "text": "Buku kecil Arthur. Di sampulnya ada simbol mata dengan pupil bulat.",
+   "gives_item": "item_arthur_notebook",
+   "gives_evidence": "ev_eye_round"
+  },
+  {
+   "scene": "bg_arthur_quarters",
+   "id": "medical_books",
+   "text": "Rak buku kedokteran. Di antara buku, ada map rekam medis berlabel 'Pasien 113'.",
+   "gives_item": "item_medical_record",
+   "gives_evidence": "ev_medical_record"
+  },
+  {
+   "scene": "bg_arthur_quarters",
+   "id": "diploma",
+   "text": "Ijazah kedokteran dan jabatan terakhir: Kepala Observasi, rumah sakit jiwa.",
+   "gives_evidence": "ev_diploma"
+  },
+  {
+   "scene": "bg_arthur_quarters",
+   "id": "patient_photo",
+   "text": "Foto pasien lama, wajahnya samar. Simbol mata dicap di sudut foto, pupilnya segitiga.",
+   "gives_evidence": "ev_eye_tri"
+  },
+  {
+   "scene": "bg_arthur_quarters",
+   "id": "instrument_cabinet",
+   "text": "Lemari instrumen medis. Terkunci."
+  },
+  {
+   "scene": "bg_arthur_quarters",
+   "id": "wall_safe",
+   "text": "Brankas di dinding. Butuh kombinasi."
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "neat_bed",
+   "text": "Tempat tidur rapi, seperti tidak pernah ditiduri, tapi bantalnya masih wangi."
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "open_suitcase",
+   "text": "Koper setengah terisi. Pakaian terlipat dan beberapa dokumen terselip.",
+   "gives_evidence": "ev_elena_suitcase"
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "cracked_mirror",
+   "text": "Cermin retak. Di pinggirnya terselip foto-foto kecil."
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "camera",
+   "text": "Kamera tua milik Elena. Rol filmnya masih terpasang.",
+   "gives_evidence": "ev_elena_camera"
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "pinned_photos",
+   "text": "Foto-foto penghuni, semuanya diambil dari sudut tersembunyi.",
+   "gives_evidence": "ev_elena_photos"
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "wardrobe_gap",
+   "text": "Lemari dengan celah di belakangnya. Ada udara dingin keluar dari sana."
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "empty_hook",
+   "text": "Kait kosong di dinding. Tempat syal merah biasanya tergantung.",
+   "gives_evidence": "ev_empty_hook"
+  },
+  {
+   "scene": "bg_elena_room",
+   "id": "boarded_window",
+   "text": "Jendela dipapani dari luar. Kamar ini sengaja dibuat tak terlihat dari halaman."
+  },
+  {
+   "scene": "bg_hidden_space",
+   "id": "folding_mattress",
+   "text": "Kasur lipat dan selimut. Seseorang tinggal di sini cukup lama."
+  },
+  {
+   "scene": "bg_hidden_space",
+   "id": "candle_table",
+   "text": "Peti dengan lilin, termos, dan kamera. Lilinnya masih hangat.",
+   "gives_evidence": "ev_hidden_candle"
+  },
+  {
+   "scene": "bg_hidden_space",
+   "id": "notes_wall",
+   "text": "Catatan dan benang merah: rekaman kegiatan Arthur selama bertahun-tahun.",
+   "gives_evidence": "ev_hidden_notes"
+  },
+  {
+   "scene": "bg_hidden_space",
+   "id": "peep_slits",
+   "text": "Celah-celah intip menghadap koridor dan lobi."
+  },
+  {
+   "scene": "bg_hidden_space",
+   "id": "stolen_archives",
+   "text": "Arsip kamar 113 yang diambil dan disimpan di sini.",
+   "gives_evidence": "ev_archives_stolen"
+  },
+  {
+   "scene": "bg_vacant_room_2f",
+   "id": "peeling_wallpaper",
+   "text": "Wallpaper mengelupas. Di baliknya, goresan hitungan dan sebuah simbol mata.",
+   "gives_evidence": "ev_vacant_scratches"
+  },
+  {
+   "scene": "bg_vacant_room_2f",
+   "id": "bare_mattress",
+   "text": "Kasur tanpa sprei. Ada noda lama dan bau apak."
+  },
+  {
+   "scene": "bg_vacant_room_2f",
+   "id": "torn_curtain",
+   "text": "Tirai sobek. Dari jendela terlihat atap lobi."
+  },
+  {
+   "scene": "bg_vacant_room_2f",
+   "id": "covered_mirror",
+   "text": "Cermin tertutup kain. Anda tidak berani membukanya."
+  },
+  {
+   "scene": "bg_vacant_room_2f",
+   "id": "floor_stain",
+   "text": "Noda gelap di lantai. Sudah lama kering, tapi bentuknya seperti seseorang pernah berbaring di sini."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "name": "Marcus Reed",
+ "portrait": "portrait_marcus",
+ "location": "bg_marcus_room",
+ "trust_gate": 2,
+ "topics": [
+  {
+   "id": "past",
+   "question": "Anda pernah dipenjara?",
+   "casual": {
+    "text": "Ya. Sudah selesai. Tidak perlu diungkit.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Kau datang untuk menghakimi?",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_marcus_parole": {
+     "text": "Surat itu benar. Aku bebas bersyarat. Hidupku tenang, sampai kamu datang.",
+     "expr": "angry",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Pergi.",
+    "expr": "angry",
+    "trust": -1
+   }
+  },
+  {
+   "id": "locks",
+   "question": "Mengapa begitu banyak gembok?",
+   "casual": {
+    "text": "Karena aku suka kunci.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Orang-orang di sini mengintip. Aku tidak suka diintip.",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_peephole_log": {
+     "text": "Jadi benar. Perempuan tua itu memata-matai semua orang.",
+     "expr": "neutral",
+     "trust": 1
+    },
+    "ev_marcus_tally": {
+     "text": "Itu... hari-hari aku di dalam. Bukan urusan Elena.",
+     "expr": "angry",
+     "trust": 0
+    }
+   },
+   "wrong_evidence": {
+    "text": "Tanya hal lain.",
+    "expr": "angry",
+    "trust": -1
+   }
+  },
+  {
+   "id": "elena",
+   "question": "Apakah Anda kenal Elena?",
+   "casual": {
+    "text": "Pernah melihatnya sekali di tangga. Sopan. Satu-satunya yang menyapa.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Aku tidak menyakitinya. Percayalah.",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_footprints": {
+     "text": "Jejak kakiku? Aku mengantar sampah. Hanya itu.",
+     "expr": "neutral",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Cukup.",
+    "expr": "angry",
+    "trust": -1
+   }
+  },
+  {
+   "id": "victor",
+   "question": "Victor bilang Anda berbahaya.",
+   "casual": {
+    "text": "Victor mabuk. Aku tahu rahasianya, dia tahu rahasiaku.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Dia berbohong setiap kali bibirnya terbuka.",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_muddy_shoes": {
+     "text": "Dia juga keluar malam itu. Aku melihatnya dari lubang intip.",
+     "expr": "neutral",
+     "trust": 2
+    }
+   },
+   "wrong_evidence": {
+    "text": "Aku tidak peduli.",
+    "expr": "angry",
+    "trust": -1
+   }
+  }
+ ]
+}

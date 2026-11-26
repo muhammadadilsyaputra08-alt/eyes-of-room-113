@@ -1,0 +1,258 @@
+{
+  "app": "Eyes of Room 113",
+  "appId": "com.eyesofroom113.game",
+  "stack": "vanilla ES modules (web/) + Capacitor Android; tanpa build web",
+  "entry": "web/index.html -> js/main.js",
+  "modules": {
+    "audio.js": {
+      "purpose": "WebAudio bgm/sfx",
+      "lines": 82,
+      "imports": [
+        "core.js"
+      ],
+      "exports": [
+        "Audio"
+      ]
+    },
+    "board.js": {
+      "purpose": "modal Detective Board",
+      "lines": 102,
+      "imports": [
+        "audio.js",
+        "core.js",
+        "game.js",
+        "ui.js"
+      ],
+      "exports": [
+        "Board"
+      ]
+    },
+    "core.js": {
+      "purpose": "util, bus, DATA loader, sprite atlas, state+save (localStorage)",
+      "lines": 146,
+      "imports": [],
+      "exports": [
+        "W",
+        "el",
+        "clamp",
+        "sleep",
+        "rnd",
+        "pick",
+        "shuffle",
+        "bus",
+        "DATA",
+        "loadData",
+        "SP",
+        "loadSprites",
+        "loadImg",
+        "spriteURL",
+        "spr",
+        "setSprite",
+        "IMG",
+        "loadImages",
+        "SAVE_KEY",
+        "META_KEY",
+        "CK_KEY",
+        "newState",
+        "S",
+        "setState",
+        "loadMeta",
+        "META",
+        "saveMeta",
+        "saveNow",
+        "autosave",
+        "hasSave",
+        "loadSave",
+        "saveCheckpoint",
+        "loadCheckpoint",
+        "clearAll",
+        "has"
+      ]
+    },
+    "dialogue.js": {
+      "purpose": "interogasi (Dialogue) dan konfrontasi akhir (Final)",
+      "lines": 170,
+      "imports": [
+        "audio.js",
+        "core.js",
+        "game.js",
+        "logic.js",
+        "ui.js"
+      ],
+      "exports": [
+        "Dialogue",
+        "Final"
+      ]
+    },
+    "game.js": {
+      "purpose": "controller G: bukti/item/xp/trust, bab, travel, interact, combine, kontradiksi, papan",
+      "lines": 392,
+      "imports": [
+        "audio.js",
+        "core.js",
+        "logic.js",
+        "scene.js",
+        "ui.js"
+      ],
+      "exports": [
+        "G"
+      ]
+    },
+    "logic.js": {
+      "purpose": "ATURAN deklaratif: unlock lokasi, RULES hotspot, GOALS bab, SUPPORTS, VERDICTS, TIMELINE, FINAL, ending, DOCS",
+      "lines": 253,
+      "imports": [
+        "core.js"
+      ],
+      "exports": [
+        "XP",
+        "LEVELS",
+        "SKILL_ORDER",
+        "SKILL_NAMES",
+        "SKILL_DESC",
+        "check",
+        "LOCS",
+        "MAP_NODE",
+        "MOVES",
+        "EXTRA_HOTSPOTS",
+        "EXTRA_TEXT",
+        "ITEM_EV",
+        "EXTRA_ITEMS",
+        "RULES",
+        "NPCS",
+        "GATE_TEXT",
+        "DLG_HOOKS",
+        "GOALS",
+        "BGM_CHAIN",
+        "SUPPORTS",
+        "KEY_EVIDENCE",
+        "VERDICTS",
+        "TIMELINE",
+        "FINAL",
+        "Q1",
+        "Q2",
+        "computeEnding",
+        "DOCS",
+        "CHAR_FILES",
+        "PROLOG",
+        "TUTORIAL"
+      ]
+    },
+    "main.js": {
+      "purpose": "boot, expose window.__eor",
+      "lines": 26,
+      "imports": [
+        "audio.js",
+        "core.js",
+        "game.js",
+        "logic.js",
+        "scene.js",
+        "ui.js"
+      ],
+      "exports": []
+    },
+    "puzzles.js": {
+      "purpose": "widget puzzle (numlock, eyecombo, clock, audio, timeline, gears, hiddenmarks, slider, redactdoc)",
+      "lines": 167,
+      "imports": [
+        "audio.js",
+        "core.js",
+        "game.js",
+        "logic.js",
+        "ui.js"
+      ],
+      "exports": [
+        "Puzzles"
+      ]
+    },
+    "scene.js": {
+      "purpose": "renderer canvas + hit-test hotspot + efek horor",
+      "lines": 90,
+      "imports": [
+        "core.js"
+      ],
+      "exports": [
+        "Scene"
+      ]
+    },
+    "ui.js": {
+      "purpose": "UI DOM: HUD, panel, notebook, inventory, peta, pengaturan, title, ending",
+      "lines": 422,
+      "imports": [
+        "audio.js",
+        "board.js",
+        "core.js",
+        "dialogue.js",
+        "game.js",
+        "logic.js",
+        "puzzles.js",
+        "scene.js"
+      ],
+      "exports": [
+        "UI"
+      ]
+    }
+  },
+  "logicSections": [
+    "XP",
+    "LEVELS",
+    "SKILL_ORDER",
+    "SKILL_NAMES",
+    "SKILL_DESC",
+    "check",
+    "LOCS",
+    "MAP_NODE",
+    "MOVES",
+    "EXTRA_HOTSPOTS",
+    "EXTRA_TEXT",
+    "ITEM_EV",
+    "EXTRA_ITEMS",
+    "RULES",
+    "NPCS",
+    "GATE_TEXT",
+    "DLG_HOOKS",
+    "GOALS",
+    "BGM_CHAIN",
+    "SUPPORTS",
+    "KEY_EVIDENCE",
+    "VERDICTS",
+    "TIMELINE",
+    "FINAL",
+    "Q1",
+    "Q2",
+    "computeEnding",
+    "DOCS",
+    "CHAR_FILES",
+    "PROLOG",
+    "TUTORIAL"
+  ],
+  "dataFiles": {
+    "audio_manifest.json": 9141,
+    "chapters.json": 2498,
+    "dialogue_arthur.json": 3313,
+    "dialogue_daniel.json": 2547,
+    "dialogue_evelyn.json": 2888,
+    "dialogue_marcus.json": 2527,
+    "dialogue_victor.json": 3002,
+    "endings.json": 1080,
+    "evidence.json": 7040,
+    "hotspot_text.json": 17183,
+    "hotspots.json": 14238,
+    "items.json": 2994,
+    "map_graph.json": 9602,
+    "map_node_rects.json": 1303,
+    "ui_layout.json": 1251
+  },
+  "assets": {
+    "img": 37,
+    "bgm": 8,
+    "sfx": 23
+  },
+  "storageKeys": [
+    "eor113.save.v1",
+    "eor113.meta.v1",
+    "eor113.ck.N"
+  ],
+  "debug": "window.__eor = {G, UI, Scene, Audio, Core, Logic, S, DATA}",
+  "tasks": "lihat docs/APP_MAP.md bagian \"Cara mengubah X\""
+}

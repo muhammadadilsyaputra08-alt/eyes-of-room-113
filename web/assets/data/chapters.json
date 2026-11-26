@@ -1,0 +1,65 @@
+[
+ {
+  "index": 0,
+  "title": "Prolog — The Missing Girl",
+  "intro": "Laporan orang hilang: Elena Voss, terakhir terlihat di sekitar Ashwood Residence. Seseorang mengirim pesan yang memanggil Anda ke sana. Anda tiba, dan melihat pintu 113 untuk pertama kali.",
+  "objective": "Tiba di Ashwood; masuk lobi; lihat pintu 113",
+  "bgm": "bgm_title→bgm_explore"
+ },
+ {
+  "index": 1,
+  "title": "Bab 1 — Welcome to Ashwood",
+  "intro": "Arthur menyambut Anda terlalu ramah. Denah gedung dan daftar penghuni jadi petunjuk pertama. Kamar 113 tidak tercatat. Dari lantai dua terdengar sesuatu.",
+  "objective": "Kenali Arthur; baca daftar penghuni; selidiki koridor 2F",
+  "bgm": "bgm_explore"
+ },
+ {
+  "index": 2,
+  "title": "Bab 2 — The Neighbors",
+  "intro": "Setiap penghuni punya versi malam itu. Victor dan Evelyn saling bertentangan.",
+  "objective": "Interogasi 4 penghuni; temukan kontradiksi pertama",
+  "bgm": "bgm_interrogation"
+ },
+ {
+  "index": 3,
+  "title": "Bab 3 — Someone Is Watching",
+  "intro": "Barang-barang berpindah. Seseorang tahu setiap langkah Anda.",
+  "objective": "Selidiki halaman belakang; temukan siapa yang mengamati",
+  "bgm": "bgm_explore→bgm_horror"
+ },
+ {
+  "index": 4,
+  "title": "Bab 4 — The Doctor's Past",
+  "intro": "Berkas lama rumah sakit jiwa membuka masa lalu Arthur. Nama-nama di dokumen tak asing.",
+  "objective": "Masuk ruang pribadi Arthur, gudang, basement",
+  "bgm": "bgm_secret"
+ },
+ {
+  "index": 5,
+  "title": "Bab 5 — Room 113",
+  "intro": "Anda menemukan cara masuk. Di dalam, benda-benda yang tidak sesuai dengan kamar kosong. Salah satunya milik Elena.",
+  "objective": "Buka kotak arsip dengan 4 simbol mata",
+  "bgm": "bgm_secret→bgm_horror"
+ },
+ {
+  "index": 6,
+  "title": "Bab 6 — The False Witness",
+  "intro": "Seorang saksi utama berbohong. Anda harus mengulang investigasi dan menilai ulang bukti.",
+  "objective": "Konfrontasi ulang; beda kebohongan dan ingatan keliru",
+  "bgm": "bgm_interrogation"
+ },
+ {
+  "index": 7,
+  "title": "Bab 7 — Behind the Walls",
+  "intro": "Di balik dinding apartemen ada ruang yang tidak ada di denah mana pun.",
+  "objective": "Temukan ruang tersembunyi; baca catatan",
+  "bgm": "bgm_horror→bgm_reveal"
+ },
+ {
+  "index": 8,
+  "title": "Bab 8 — The Eyes Never Close",
+  "intro": "Anda menyusun semua bukti, menghadapi orang yang sebenarnya terlibat, dan menentukan kesimpulan.",
+  "objective": "Susun bukti; konfrontasi; pilih kesimpulan",
+  "bgm": "bgm_reveal→bgm_ending"
+ }
+]

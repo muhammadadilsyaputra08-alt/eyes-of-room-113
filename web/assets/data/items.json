@@ -1,0 +1,124 @@
+{
+ "items": [
+  {
+   "id": "item_old_brass_key",
+   "name": "Kunci Kuningan Tua",
+   "description": "Kunci kecil dengan ukiran bunga. Cocok untuk laci kayu.",
+   "combines_with": null
+  },
+  {
+   "id": "item_rusty_key",
+   "name": "Kunci Berkarat",
+   "description": "Besar dan berat. Mungkin untuk pintu baja.",
+   "combines_with": null
+  },
+  {
+   "id": "item_torn_photo_a",
+   "name": "Sobekan Foto A",
+   "description": "Setengah foto. Seseorang berdiri di depan gedung.",
+   "combines_with": [
+    "item_torn_photo_b",
+    "item_photo_complete"
+   ]
+  },
+  {
+   "id": "item_torn_photo_b",
+   "name": "Sobekan Foto B",
+   "description": "Setengah lainnya. Wajah seseorang separuh terlihat.",
+   "combines_with": [
+    "item_torn_photo_a",
+    "item_photo_complete"
+   ]
+  },
+  {
+   "id": "item_photo_complete",
+   "name": "Foto Lengkap",
+   "description": "Foto utuh: Arthur muda berdiri bersama seorang perempuan. Wajahnya terlalu mirip seseorang yang Anda cari.",
+   "combines_with": null
+  },
+  {
+   "id": "item_cassette_tape",
+   "name": "Kaset",
+   "description": "Label tulisan tangan: '113 – malam'.",
+   "combines_with": [
+    "item_tape_recorder",
+    "ev_recording_113"
+   ]
+  },
+  {
+   "id": "item_tape_recorder",
+   "name": "Tape recorder",
+   "description": "Mesin tua yang masih berfungsi, menunggu kaset.",
+   "combines_with": [
+    "item_cassette_tape",
+    "ev_recording_113"
+   ]
+  },
+  {
+   "id": "item_maintenance_note",
+   "name": "Catatan Perawatan",
+   "description": "Daftar perbaikan gedung. Ada baris 'dinding antara 105 dan 113: JANGAN DIBUKA'.",
+   "combines_with": null
+  },
+  {
+   "id": "item_room_register",
+   "name": "Buku Daftar Penghuni",
+   "description": "Catatan penyewa. 113 tidak tercatat; 105 dicoret.",
+   "combines_with": null
+  },
+  {
+   "id": "item_broken_watch",
+   "name": "Jam Tangan Retak",
+   "description": "Jarum berhenti pukul 21.47.",
+   "combines_with": null
+  },
+  {
+   "id": "item_medical_record",
+   "name": "Rekam Medis",
+   "description": "Map 'Pasien 113'. Nama pasien disamarkan, simbol mata dicap di sudut.",
+   "combines_with": null
+  },
+  {
+   "id": "item_code_paper",
+   "name": "Kertas Kode",
+   "description": "Angka dicoret-coret. Mungkin kombinasi, jika digabung dengan catatan lain.",
+   "combines_with": [
+    "item_arthur_notebook"
+   ]
+  },
+  {
+   "id": "item_arthur_notebook",
+   "name": "Buku Catatan Arthur",
+   "description": "Catatan kebiasaan penghuni. Ada angka yang melengkapi kertas kode.",
+   "combines_with": [
+    "item_code_paper"
+   ]
+  }
+ ],
+ "combinations": [
+  {
+   "inputs": [
+    "item_torn_photo_a",
+    "item_torn_photo_b"
+   ],
+   "result": "item_photo_complete",
+   "sfx": "sfx_combine_item"
+  },
+  {
+   "inputs": [
+    "item_cassette_tape",
+    "item_tape_recorder"
+   ],
+   "result": "ev_recording_113",
+   "sfx": "sfx_tape_play"
+  },
+  {
+   "inputs": [
+    "item_code_paper",
+    "item_arthur_notebook"
+   ],
+   "result": "puzzle_combo_cabinet_code",
+   "sfx": "sfx_combine_item"
+  }
+ ]
+}

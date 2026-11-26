@@ -1,0 +1,292 @@
+{
+ "evidence": [
+  {
+   "id": "ev_register_no113",
+   "label": "Kamar 113 tidak tercatat",
+   "source": "lobby/room_register"
+  },
+  {
+   "id": "ev_admin_elena",
+   "label": "Nama E. Voss di buku besar",
+   "source": "admin/desk_ledger"
+  },
+  {
+   "id": "ev_clock_2130",
+   "label": "Jam lobi berhenti 21.30",
+   "source": "lobby/wall_clock"
+  },
+  {
+   "id": "ev_notice_113",
+   "label": "Larangan mendekati 113",
+   "source": "lobby/framed_notice"
+  },
+  {
+   "id": "ev_calendar_circle",
+   "label": "Tanggal dilingkari di kamar Victor",
+   "source": "victor/calendar"
+  },
+  {
+   "id": "ev_radio_news",
+   "label": "Siaran berita gadis hilang",
+   "source": "victor/radio"
+  },
+  {
+   "id": "ev_photo_back_text",
+   "label": "Tulisan di balik foto Victor",
+   "source": "victor/photo_back"
+  },
+  {
+   "id": "ev_muddy_shoes",
+   "label": "Sepatu Victor bertanah halaman",
+   "source": "victor/muddy_shoes"
+  },
+  {
+   "id": "ev_cctv_2145",
+   "label": "Rekaman CCTV 21.45 keluar pintu belakang",
+   "source": "daniel/cctv_monitors"
+  },
+  {
+   "id": "ev_cctv_deleted",
+   "label": "Rekaman CCTV dihapus manual",
+   "source": "daniel/pc_tower"
+  },
+  {
+   "id": "ev_peephole_log",
+   "label": "Catatan keluar-masuk Evelyn",
+   "source": "evelyn/peephole_door"
+  },
+  {
+   "id": "ev_newspaper_clip",
+   "label": "Kliping hilangnya gadis sebelum laporan",
+   "source": "evelyn/newspaper_stacks"
+  },
+  {
+   "id": "ev_eye_round",
+   "label": "Simbol mata pupil bulat",
+   "source": "arthur/small_notebook"
+  },
+  {
+   "id": "ev_eye_slit",
+   "label": "Simbol mata pupil celah",
+   "source": "basement/eye_symbol_wall"
+  },
+  {
+   "id": "ev_eye_cross",
+   "label": "Simbol mata pupil silang",
+   "source": "evelyn/tilted_painting"
+  },
+  {
+   "id": "ev_eye_tri",
+   "label": "Simbol mata pupil segitiga",
+   "source": "arthur/patient_photo"
+  },
+  {
+   "id": "ev_medical_record",
+   "label": "Rekam medis Pasien 113",
+   "source": "arthur/medical_books"
+  },
+  {
+   "id": "ev_key_missing",
+   "label": "Kunci kamar 105 hilang",
+   "source": "admin/key_board"
+  },
+  {
+   "id": "ev_fresh_mound",
+   "label": "Tanah baru digali",
+   "source": "backyard/fresh_mound"
+  },
+  {
+   "id": "ev_footprints",
+   "label": "Dua pasang jejak ke pagar",
+   "source": "backyard/footprints"
+  },
+  {
+   "id": "ev_observation_wall",
+   "label": "Dinding foto di 113",
+   "source": "room113/photo_wall"
+  },
+  {
+   "id": "ev_observation_notes",
+   "label": "Catatan pengamatan Arthur",
+   "source": "room113/notebooks"
+  },
+  {
+   "id": "ev_scarf_elena",
+   "label": "Syal merah Elena",
+   "source": "room113/elena_scarf"
+  },
+  {
+   "id": "ev_peephole_113",
+   "label": "Lubang intip di 113",
+   "source": "room113/peephole"
+  },
+  {
+   "id": "ev_elena_suitcase",
+   "label": "Koper Elena",
+   "source": "elena_room/open_suitcase"
+  },
+  {
+   "id": "ev_hidden_notes",
+   "label": "Catatan tersembunyi di balik dinding",
+   "source": "hidden_space/notes_wall"
+  },
+  {
+   "id": "ev_archives_stolen",
+   "label": "Arsip 113 yang diambil",
+   "source": "hidden_space/stolen_archives"
+  },
+  {
+   "id": "ev_recording_113",
+   "label": "Rekaman memanggil nama pemain",
+   "source": "kaset + tape recorder"
+  },
+  {
+   "id": "ev_old_photo_basement",
+   "label": "Foto lama Arthur dan sosok mirip Elena (secret ending)",
+   "source": "basement/crates"
+  },
+  {
+   "id": "ev_marcus_tally",
+   "label": "Hitungan di dinding Marcus",
+   "source": "marcus/tally_wall"
+  },
+  {
+   "id": "ev_hospital_crate",
+   "label": "Peti arsip rumah sakit",
+   "source": "basement/crates"
+  },
+  {
+   "id": "ev_bottles",
+   "label": "Botol minuman di kamar Victor",
+   "source": "victor/bottle_table"
+  },
+  {
+   "id": "ev_broken_watch_time",
+   "label": "Jam tangan berhenti 21.47",
+   "source": "backyard/fresh_mound"
+  },
+  {
+   "id": "ev_diploma",
+   "label": "Jabatan Kepala Observasi di RSJ",
+   "source": "arthur/diploma"
+  },
+  {
+   "id": "ev_door_105",
+   "label": "Lantai depan 105 baru disapu",
+   "source": "corridor_1f/door_105"
+  },
+  {
+   "id": "ev_door_113",
+   "label": "Cahaya hijau di bawah pintu 113",
+   "source": "corridor_2f/door_113"
+  },
+  {
+   "id": "ev_elena_camera",
+   "label": "Kamera Elena dengan rol terpasang",
+   "source": "elena_room/camera"
+  },
+  {
+   "id": "ev_elena_photos",
+   "label": "Foto penghuni dari sudut tersembunyi",
+   "source": "elena_room/pinned_photos"
+  },
+  {
+   "id": "ev_empty_hook",
+   "label": "Kait syal merah kosong",
+   "source": "elena_room/empty_hook"
+  },
+  {
+   "id": "ev_hidden_candle",
+   "label": "Lilin masih hangat di ruang tersembunyi",
+   "source": "hidden_space/candle_table"
+  },
+  {
+   "id": "ev_marcus_parole",
+   "label": "Surat bebas bersyarat Marcus",
+   "source": "marcus/letter_floor"
+  },
+  {
+   "id": "ev_old_painting",
+   "label": "Lukisan lama gedung",
+   "source": "storage_room/stacked_paintings"
+  },
+  {
+   "id": "ev_two_cups",
+   "label": "Dua cangkir teh di kamar Evelyn",
+   "source": "evelyn/tea_table"
+  },
+  {
+   "id": "ev_vacant_scratches",
+   "label": "Goresan di balik wallpaper kamar kosong",
+   "source": "vacant_room/peeling_wallpaper"
+  },
+  {
+   "id": "ev_wet_jacket",
+   "label": "Jaket basah di jemuran laundry",
+   "source": "laundry/hanging_clothes"
+  }
+ ],
+ "contradictions": [
+  {
+   "id": "co_victor_evelyn",
+   "statement": "Victor: 'aku dengar suara perempuan dari atas' vs Evelyn: 'tak ada yang naik malam itu'",
+   "evidence": [
+    "ev_peephole_log",
+    "ev_radio_news"
+   ],
+   "resolution_hint": "Salah satu menyembunyikan sesuatu; Evelyn mengamati lorong lantai 1, tidak lantai 2.",
+   "marker": "marker_contradiction"
+  },
+  {
+   "id": "co_arthur_elena",
+   "statement": "Arthur: 'saya tidak mengenal Elena' vs catatan administrasi",
+   "evidence": [
+    "ev_admin_elena",
+    "ev_key_missing"
+   ],
+   "resolution_hint": "Arthur mengenal Elena; kunci 105 hilang.",
+   "marker": "marker_contradiction"
+  },
+  {
+   "id": "co_arthur_113",
+   "statement": "Arthur: '113 tidak layak huni' vs ruang observasi",
+   "evidence": [
+    "ev_observation_wall",
+    "ev_observation_notes"
+   ],
+   "resolution_hint": "113 punya fungsi tak tercatat.",
+   "marker": "marker_contradiction"
+  },
+  {
+   "id": "co_daniel_footage",
+   "statement": "Daniel: 'tidak pernah menyentuh rekaman' vs log hapus",
+   "evidence": [
+    "ev_cctv_deleted",
+    "ev_cctv_2145"
+   ],
+   "resolution_hint": "Daniel menghapus sebagian, bukan seluruhnya.",
+   "marker": "marker_contradiction"
+  },
+  {
+   "id": "co_victor_night",
+   "statement": "Victor: 'tidak keluar kamar' vs CCTV & sepatu bertanah",
+   "evidence": [
+    "ev_cctv_2145",
+    "ev_muddy_shoes"
+   ],
+   "resolution_hint": "Victor keluar ke halaman belakang malam itu.",
+   "marker": "marker_contradiction"
+  },
+  {
+   "id": "co_time_2130_2145",
+   "statement": "Elena terakhir terlihat 21.30 vs CCTV 21.45 pintu belakang",
+   "evidence": [
+    "ev_clock_2130",
+    "ev_cctv_2145",
+    "ev_broken_watch_time"
+   ],
+   "resolution_hint": "Dua orang keluar; salah satunya bukan Elena.",
+   "marker": "marker_contradiction"
+  }
+ ]
+}

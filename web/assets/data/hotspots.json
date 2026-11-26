@@ -1,0 +1,1151 @@
+{
+ "bg_lobby": [
+  {
+   "id": "front_desk",
+   "rect": [
+    84,
+    98,
+    152,
+    56
+   ],
+   "label": "Meja resepsi",
+   "type": "inspect"
+  },
+  {
+   "id": "room_register",
+   "rect": [
+    118,
+    90,
+    30,
+    8
+   ],
+   "label": "Buku daftar penghuni",
+   "type": "item"
+  },
+  {
+   "id": "service_bell",
+   "rect": [
+    158,
+    90,
+    12,
+    9
+   ],
+   "label": "Bel resepsi",
+   "type": "inspect"
+  },
+  {
+   "id": "mailboxes",
+   "rect": [
+    10,
+    38,
+    68,
+    50
+   ],
+   "label": "Kotak surat penghuni",
+   "type": "inspect"
+  },
+  {
+   "id": "wall_clock",
+   "rect": [
+    158,
+    25,
+    20,
+    20
+   ],
+   "label": "Jam dinding (berhenti)",
+   "type": "clue"
+  },
+  {
+   "id": "stairs_up",
+   "rect": [
+    240,
+    40,
+    79,
+    110
+   ],
+   "label": "Tangga ke lantai 2",
+   "type": "move"
+  },
+  {
+   "id": "framed_notice",
+   "rect": [
+    188,
+    34,
+    28,
+    22
+   ],
+   "label": "Pengumuman usang",
+   "type": "inspect"
+  }
+ ],
+ "bg_corridor_2f": [
+  {
+   "id": "door_113",
+   "rect": [
+    145,
+    63,
+    31,
+    51
+   ],
+   "label": "Kamar 113 (dipaku papan)",
+   "type": "clue"
+  },
+  {
+   "id": "door_112",
+   "rect": [
+    212.2,
+    60,
+    12,
+    52
+   ],
+   "label": "Kamar 112",
+   "type": "move"
+  },
+  {
+   "id": "door_105",
+   "rect": [
+    0,
+    10,
+    60,
+    140
+   ],
+   "label": "Kamar 105",
+   "type": "move"
+  },
+  {
+   "id": "door_108",
+   "rect": [
+    250,
+    20,
+    70,
+    140
+   ],
+   "label": "Kamar 108",
+   "type": "move"
+  }
+ ],
+ "bg_victor_room": [
+  {
+   "id": "bottle_table",
+   "rect": [
+    120,
+    78,
+    64,
+    26
+   ],
+   "label": "Botol minuman",
+   "type": "clue"
+  },
+  {
+   "id": "bottle_floor",
+   "rect": [
+    136,
+    134,
+    10,
+    16
+   ],
+   "label": "Botol di bawah meja",
+   "type": "clue"
+  },
+  {
+   "id": "calendar",
+   "rect": [
+    128,
+    30,
+    34,
+    36
+   ],
+   "label": "Kalender (tanggal dilingkari)",
+   "type": "clue"
+  },
+  {
+   "id": "radio",
+   "rect": [
+    208,
+    60,
+    50,
+    44
+   ],
+   "label": "Radio tua",
+   "type": "audio"
+  },
+  {
+   "id": "photo_back",
+   "rect": [
+    272,
+    72,
+    18,
+    16
+   ],
+   "label": "Foto keluarga dibalik",
+   "type": "clue"
+  },
+  {
+   "id": "dresser_drawer",
+   "rect": [
+    262,
+    92,
+    56,
+    54
+   ],
+   "label": "Laci terkunci",
+   "type": "lock"
+  },
+  {
+   "id": "muddy_shoes",
+   "rect": [
+    96,
+    158,
+    32,
+    16
+   ],
+   "label": "Sepatu bernoda tanah",
+   "type": "clue"
+  },
+  {
+   "id": "paper_under_rug",
+   "rect": [
+    214,
+    158,
+    24,
+    10
+   ],
+   "label": "Kertas di bawah karpet",
+   "type": "item"
+  }
+ ],
+ "bg_basement": [
+  {
+   "id": "eye_symbol_wall",
+   "rect": [
+    128,
+    62,
+    44,
+    28
+   ],
+   "label": "Simbol mata (pupil celah)",
+   "type": "puzzle"
+  },
+  {
+   "id": "boiler_valve",
+   "rect": [
+    42,
+    74,
+    18,
+    18
+   ],
+   "label": "Katup boiler",
+   "type": "puzzle"
+  },
+  {
+   "id": "crates",
+   "rect": [
+    232,
+    84,
+    64,
+    60
+   ],
+   "label": "Peti lama",
+   "type": "item"
+  },
+  {
+   "id": "puddle",
+   "rect": [
+    110,
+    150,
+    90,
+    20
+   ],
+   "label": "Genangan air",
+   "type": "inspect"
+  },
+  {
+   "id": "stairs_up",
+   "rect": [
+    286,
+    0,
+    33,
+    50
+   ],
+   "label": "Tangga ke lobi",
+   "type": "move"
+  }
+ ],
+ "bg_room113": [
+  {
+   "id": "photo_wall",
+   "rect": [
+    96,
+    16,
+    156,
+    88
+   ],
+   "label": "Dinding foto & benang",
+   "type": "clue"
+  },
+  {
+   "id": "peephole",
+   "rect": [
+    18,
+    70,
+    8,
+    8
+   ],
+   "label": "Lubang intip menghadap koridor",
+   "type": "clue"
+  },
+  {
+   "id": "tape_recorder",
+   "rect": [
+    22,
+    92,
+    24,
+    10
+   ],
+   "label": "Tape recorder",
+   "type": "audio"
+  },
+  {
+   "id": "notebooks",
+   "rect": [
+    50,
+    88,
+    26,
+    14
+   ],
+   "label": "Buku catatan pengamatan",
+   "type": "item"
+  },
+  {
+   "id": "elena_scarf",
+   "rect": [
+    138,
+    76,
+    34,
+    60
+   ],
+   "label": "Syal merah Elena",
+   "type": "clue"
+  },
+  {
+   "id": "archive_box",
+   "rect": [
+    200,
+    118,
+    44,
+    32
+   ],
+   "label": "Kotak arsip (kombinasi mata)",
+   "type": "lock"
+  },
+  {
+   "id": "boarded_window",
+   "rect": [
+    264,
+    30,
+    46,
+    62
+   ],
+   "label": "Jendela dipapani",
+   "type": "inspect"
+  }
+ ],
+ "bg_exterior_night": [],
+ "bg_laundry": [
+  {
+   "id": "washer_1",
+   "rect": [
+    20,
+    62,
+    52,
+    70
+   ],
+   "label": "Mesin cuci 1",
+   "type": "inspect"
+  },
+  {
+   "id": "washer_2_open",
+   "rect": [
+    84,
+    62,
+    52,
+    70
+   ],
+   "label": "Mesin cuci 2 (pintu terbuka)",
+   "type": "clue"
+  },
+  {
+   "id": "washer_3",
+   "rect": [
+    148,
+    62,
+    52,
+    70
+   ],
+   "label": "Mesin cuci 3",
+   "type": "inspect"
+  },
+  {
+   "id": "hanging_clothes",
+   "rect": [
+    24,
+    30,
+    200,
+    34
+   ],
+   "label": "Pakaian di jemuran",
+   "type": "clue"
+  },
+  {
+   "id": "laundry_basket",
+   "rect": [
+    212,
+    98,
+    32,
+    36
+   ],
+   "label": "Keranjang cucian",
+   "type": "item"
+  },
+  {
+   "id": "sink",
+   "rect": [
+    250,
+    74,
+    50,
+    60
+   ],
+   "label": "Wastafel",
+   "type": "inspect"
+  },
+  {
+   "id": "floor_drain",
+   "rect": [
+    108,
+    148,
+    22,
+    12
+   ],
+   "label": "Saluran lantai",
+   "type": "clue"
+  }
+ ],
+ "bg_backyard": [
+  {
+   "id": "back_door",
+   "rect": [
+    236,
+    78,
+    30,
+    44
+   ],
+   "label": "Pintu belakang",
+   "type": "move"
+  },
+  {
+   "id": "fresh_mound",
+   "rect": [
+    60,
+    134,
+    54,
+    32
+   ],
+   "label": "Tanah gembur (bekas digali)",
+   "type": "clue"
+  },
+  {
+   "id": "footprints",
+   "rect": [
+    136,
+    150,
+    92,
+    24
+   ],
+   "label": "Jejak kaki",
+   "type": "clue"
+  },
+  {
+   "id": "fence_gap",
+   "rect": [
+    100,
+    84,
+    18,
+    38
+   ],
+   "label": "Celah pagar",
+   "type": "move"
+  },
+  {
+   "id": "trash_cans",
+   "rect": [
+    188,
+    122,
+    32,
+    28
+   ],
+   "label": "Tong sampah",
+   "type": "item"
+  }
+ ],
+ "bg_admin_office": [
+  {
+   "id": "key_board",
+   "rect": [
+    16,
+    24,
+    70,
+    52
+   ],
+   "label": "Papan kunci (satu kunci hilang)",
+   "type": "clue"
+  },
+  {
+   "id": "filing_cabinet",
+   "rect": [
+    240,
+    50,
+    60,
+    82
+   ],
+   "label": "Lemari arsip penyewa",
+   "type": "lock"
+  },
+  {
+   "id": "desk_ledger",
+   "rect": [
+    98,
+    90,
+    28,
+    10
+   ],
+   "label": "Buku besar penyewa",
+   "type": "item"
+  },
+  {
+   "id": "typewriter",
+   "rect": [
+    142,
+    80,
+    34,
+    20
+   ],
+   "label": "Mesin tik",
+   "type": "clue"
+  },
+  {
+   "id": "desk_drawer",
+   "rect": [
+    80,
+    110,
+    56,
+    28
+   ],
+   "label": "Laci meja",
+   "type": "lock"
+  },
+  {
+   "id": "window_blinds",
+   "rect": [
+    110,
+    18,
+    54,
+    48
+   ],
+   "label": "Jendela",
+   "type": "inspect"
+  }
+ ],
+ "bg_storage_room": [
+  {
+   "id": "shelves",
+   "rect": [
+    10,
+    36,
+    100,
+    90
+   ],
+   "label": "Rak penyimpanan",
+   "type": "inspect"
+  },
+  {
+   "id": "covered_furniture",
+   "rect": [
+    120,
+    66,
+    76,
+    68
+   ],
+   "label": "Perabot tertutup kain",
+   "type": "clue"
+  },
+  {
+   "id": "stacked_paintings",
+   "rect": [
+    210,
+    50,
+    72,
+    76
+   ],
+   "label": "Lukisan bertumpuk",
+   "type": "clue"
+  },
+  {
+   "id": "locked_trunk",
+   "rect": [
+    256,
+    106,
+    54,
+    44
+   ],
+   "label": "Peti terkunci",
+   "type": "lock"
+  }
+ ],
+ "bg_marcus_room": [
+  {
+   "id": "door_locks",
+   "rect": [
+    8,
+    26,
+    54,
+    100
+   ],
+   "label": "Pintu dengan banyak kunci",
+   "type": "lock"
+  },
+  {
+   "id": "tally_wall",
+   "rect": [
+    94,
+    32,
+    100,
+    44
+   ],
+   "label": "Coretan hitungan di dinding",
+   "type": "clue"
+  },
+  {
+   "id": "footlocker",
+   "rect": [
+    270,
+    108,
+    42,
+    28
+   ],
+   "label": "Peti pakaian",
+   "type": "lock"
+  },
+  {
+   "id": "cot",
+   "rect": [
+    150,
+    92,
+    110,
+    36
+   ],
+   "label": "Dipan",
+   "type": "inspect"
+  },
+  {
+   "id": "letter_floor",
+   "rect": [
+    200,
+    138,
+    22,
+    8
+   ],
+   "label": "Surat di lantai",
+   "type": "item"
+  },
+  {
+   "id": "small_photo",
+   "rect": [
+    288,
+    70,
+    16,
+    16
+   ],
+   "label": "Foto kecil dalam bingkai",
+   "type": "clue"
+  }
+ ],
+ "bg_evelyn_room": [
+  {
+   "id": "newspaper_stacks",
+   "rect": [
+    14,
+    60,
+    150,
+    70
+   ],
+   "label": "Tumpukan koran lama",
+   "type": "clue"
+  },
+  {
+   "id": "peephole_door",
+   "rect": [
+    244,
+    30,
+    56,
+    92
+   ],
+   "label": "Pintu dengan lubang intip",
+   "type": "clue"
+  },
+  {
+   "id": "tilted_painting",
+   "rect": [
+    160,
+    16,
+    56,
+    54
+   ],
+   "label": "Lukisan miring",
+   "type": "puzzle"
+  },
+  {
+   "id": "rocking_chair",
+   "rect": [
+    196,
+    62,
+    44,
+    64
+   ],
+   "label": "Kursi goyang & syal",
+   "type": "inspect"
+  },
+  {
+   "id": "tea_table",
+   "rect": [
+    110,
+    52,
+    42,
+    50
+   ],
+   "label": "Meja teh",
+   "type": "inspect"
+  },
+  {
+   "id": "wall_clock",
+   "rect": [
+    30,
+    24,
+    20,
+    20
+   ],
+   "label": "Jam dinding",
+   "type": "inspect"
+  }
+ ],
+ "bg_daniel_room": [
+  {
+   "id": "cctv_monitors",
+   "rect": [
+    34,
+    20,
+    250,
+    40
+   ],
+   "label": "Monitor rekaman CCTV",
+   "type": "clue"
+  },
+  {
+   "id": "hard_drives",
+   "rect": [
+    6,
+    52,
+    26,
+    40
+   ],
+   "label": "Tumpukan harddisk",
+   "type": "item"
+  },
+  {
+   "id": "pc_tower",
+   "rect": [
+    262,
+    66,
+    34,
+    34
+   ],
+   "label": "Komputer tower",
+   "type": "puzzle"
+  },
+  {
+   "id": "desk_drawer",
+   "rect": [
+    120,
+    102,
+    60,
+    8
+   ],
+   "label": "Laci meja",
+   "type": "lock"
+  },
+  {
+   "id": "unmade_bed",
+   "rect": [
+    226,
+    124,
+    94,
+    30
+   ],
+   "label": "Kasur berantakan",
+   "type": "inspect"
+  },
+  {
+   "id": "headset",
+   "rect": [
+    198,
+    86,
+    28,
+    22
+   ],
+   "label": "Headset",
+   "type": "inspect"
+  }
+ ],
+ "bg_arthur_quarters": [
+  {
+   "id": "small_notebook",
+   "rect": [
+    150,
+    88,
+    18,
+    8
+   ],
+   "label": "Buku kecil Arthur",
+   "type": "item"
+  },
+  {
+   "id": "medical_books",
+   "rect": [
+    10,
+    24,
+    100,
+    102
+   ],
+   "label": "Rak buku kedokteran",
+   "type": "clue"
+  },
+  {
+   "id": "diploma",
+   "rect": [
+    130,
+    26,
+    44,
+    30
+   ],
+   "label": "Ijazah kedokteran",
+   "type": "clue"
+  },
+  {
+   "id": "patient_photo",
+   "rect": [
+    184,
+    32,
+    20,
+    24
+   ],
+   "label": "Foto pasien lama",
+   "type": "clue"
+  },
+  {
+   "id": "instrument_cabinet",
+   "rect": [
+    236,
+    40,
+    68,
+    86
+   ],
+   "label": "Lemari instrumen",
+   "type": "lock"
+  },
+  {
+   "id": "wall_safe",
+   "rect": [
+    214,
+    100,
+    22,
+    24
+   ],
+   "label": "Brankas",
+   "type": "lock"
+  }
+ ],
+ "bg_corridor_2f_flicker_a": [],
+ "bg_corridor_2f_flicker_b": [],
+ "bg_corridor_2f_figure": [],
+ "bg_elena_room": [
+  {
+   "id": "neat_bed",
+   "rect": [
+    8,
+    90,
+    78,
+    42
+   ],
+   "label": "Tempat tidur rapi",
+   "type": "inspect"
+  },
+  {
+   "id": "open_suitcase",
+   "rect": [
+    124,
+    110,
+    70,
+    50
+   ],
+   "label": "Koper setengah terisi",
+   "type": "item"
+  },
+  {
+   "id": "cracked_mirror",
+   "rect": [
+    222,
+    32,
+    40,
+    60
+   ],
+   "label": "Cermin retak",
+   "type": "clue"
+  },
+  {
+   "id": "camera",
+   "rect": [
+    236,
+    88,
+    18,
+    10
+   ],
+   "label": "Kamera Elena",
+   "type": "item"
+  },
+  {
+   "id": "pinned_photos",
+   "rect": [
+    204,
+    40,
+    80,
+    46
+   ],
+   "label": "Foto-foto tertempel",
+   "type": "clue"
+  },
+  {
+   "id": "wardrobe_gap",
+   "rect": [
+    286,
+    34,
+    32,
+    94
+   ],
+   "label": "Lemari dengan celah",
+   "type": "puzzle"
+  },
+  {
+   "id": "empty_hook",
+   "rect": [
+    44,
+    36,
+    12,
+    10
+   ],
+   "label": "Kait kosong (syal merah)",
+   "type": "clue"
+  },
+  {
+   "id": "boarded_window",
+   "rect": [
+    98,
+    20,
+    58,
+    52
+   ],
+   "label": "Jendela dipapani",
+   "type": "inspect"
+  }
+ ],
+ "bg_hidden_space": [
+  {
+   "id": "folding_mattress",
+   "rect": [
+    14,
+    98,
+    86,
+    32
+   ],
+   "label": "Kasur lipat",
+   "type": "inspect"
+  },
+  {
+   "id": "candle_table",
+   "rect": [
+    122,
+    90,
+    68,
+    44
+   ],
+   "label": "Peti, lilin, dan kamera",
+   "type": "item"
+  },
+  {
+   "id": "notes_wall",
+   "rect": [
+    206,
+    62,
+    80,
+    50
+   ],
+   "label": "Dinding catatan & benang",
+   "type": "clue"
+  },
+  {
+   "id": "peep_slits",
+   "rect": [
+    200,
+    44,
+    94,
+    3
+   ],
+   "label": "Celah intip ke koridor",
+   "type": "clue"
+  },
+  {
+   "id": "stolen_archives",
+   "rect": [
+    40,
+    118,
+    42,
+    30
+   ],
+   "label": "Arsip yang dikumpulkan",
+   "type": "item"
+  }
+ ],
+ "bg_corridor_1f": [
+  {
+   "id": "door_101",
+   "rect": [
+    8,
+    4,
+    34,
+    150
+   ],
+   "label": "Kamar 101 (Evelyn)",
+   "type": "move"
+  },
+  {
+   "id": "door_102",
+   "rect": [
+    60,
+    28,
+    16,
+    100
+   ],
+   "label": "Kamar 102 (Daniel)",
+   "type": "move"
+  },
+  {
+   "id": "door_103",
+   "rect": [
+    276,
+    6,
+    26,
+    150
+   ],
+   "label": "Kamar 103 (Victor)",
+   "type": "move"
+  },
+  {
+   "id": "door_104",
+   "rect": [
+    236,
+    36,
+    18,
+    92
+   ],
+   "label": "Kamar 104 (Marcus)",
+   "type": "move"
+  },
+  {
+   "id": "door_105",
+   "rect": [
+    209,
+    52,
+    10,
+    70
+   ],
+   "label": "Kamar 105 (sudah tak tercatat)",
+   "type": "lock"
+  },
+  {
+   "id": "basement_door",
+   "rect": [
+    146,
+    62,
+    30,
+    52
+   ],
+   "label": "Pintu basement (terkunci)",
+   "type": "lock"
+  }
+ ],
+ "bg_vacant_room_2f": [
+  {
+   "id": "peeling_wallpaper",
+   "rect": [
+    10,
+    6,
+    300,
+    100
+   ],
+   "label": "Wallpaper mengelupas (ada goresan di baliknya)",
+   "type": "clue"
+  },
+  {
+   "id": "bare_mattress",
+   "rect": [
+    10,
+    90,
+    82,
+    44
+   ],
+   "label": "Kasur tanpa sprei",
+   "type": "inspect"
+  },
+  {
+   "id": "torn_curtain",
+   "rect": [
+    112,
+    14,
+    80,
+    70
+   ],
+   "label": "Tirai sobek",
+   "type": "inspect"
+  },
+  {
+   "id": "covered_mirror",
+   "rect": [
+    224,
+    26,
+    52,
+    84
+   ],
+   "label": "Cermin tertutup kain",
+   "type": "inspect"
+  },
+  {
+   "id": "floor_stain",
+   "rect": [
+    130,
+    138,
+    70,
+    28
+   ],
+   "label": "Noda gelap di lantai",
+   "type": "clue"
+  }
+ ]
+}

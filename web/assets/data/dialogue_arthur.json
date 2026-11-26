@@ -1,0 +1,133 @@
+{
+ "name": "Arthur Whitmore",
+ "portrait": "portrait_arthur",
+ "location": "bg_lobby",
+ "trust_gate": 0,
+ "topics": [
+  {
+   "id": "room_113",
+   "question": "Mengapa pintu 113 dipaku dari luar?",
+   "casual": {
+    "text": "Ruangan itu hanya tidak layak digunakan, Nak. Atapnya bocor, dindingnya rapuh.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Saya sudah bilang, ruangan itu tidak layak. Jangan mencoba membukanya.",
+    "expr": "suspicious",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_observation_wall": {
+     "text": "Dari mana Anda mendapatkan itu? ...Baiklah. Itu bukan kamar. Itu ruang catatan lama saya.",
+     "expr": "suspicious",
+     "trust": 2,
+     "unlock": [
+      "co_arthur_113"
+     ]
+    },
+    "ev_notice_113": {
+     "text": "Pengumuman itu untuk keselamatan penghuni. Hanya itu.",
+     "expr": "suspicious",
+     "trust": 0
+    }
+   },
+   "wrong_evidence": {
+    "text": "Saya tidak mengerti maksud Anda.",
+    "expr": "suspicious",
+    "trust": -1
+   }
+  },
+  {
+   "id": "hospital",
+   "question": "Anda pernah bekerja di rumah sakit jiwa?",
+   "casual": {
+    "text": "Dulu, ya. Puluhan tahun lalu. Pekerjaan yang sunyi.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Itu urusan pribadi saya. Mengapa Anda bertanya?",
+    "expr": "suspicious",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_medical_record": {
+     "text": "...Pasien itu sudah lama tiada. Berkas itu seharusnya dimusnahkan.",
+     "expr": "suspicious",
+     "trust": 2
+    },
+    "ev_diploma": {
+     "text": "Saya bangga pernah menjadi dokter. Saya tidak bangga pada beberapa metode kami.",
+     "expr": "neutral",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Saya tidak ingin membicarakan itu.",
+    "expr": "suspicious",
+    "trust": -1
+   }
+  },
+  {
+   "id": "elena",
+   "question": "Apakah Anda mengenal Elena Voss?",
+   "casual": {
+    "text": "Saya tidak mengenal siapa pun dengan nama itu.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Tidak. Dan saya tidak suka diinterogasi di rumah sendiri.",
+    "expr": "suspicious",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_admin_elena": {
+     "text": "Baik. Dia pernah menyewa sebentar. Saya lupa, itu saja. Orang tua mudah lupa.",
+     "expr": "suspicious",
+     "trust": 1,
+     "unlock": [
+      "co_arthur_elena"
+     ]
+    },
+    "ev_key_missing": {
+     "text": "Kunci itu hilang berbulan-bulan. Mungkin tikus yang mengambilnya.",
+     "expr": "suspicious",
+     "trust": 0
+    }
+   },
+   "wrong_evidence": {
+    "text": "Saya sudah menjawab.",
+    "expr": "suspicious",
+    "trust": -1
+   }
+  },
+  {
+   "id": "tenure",
+   "question": "Sudah berapa lama Anda mengelola Ashwood?",
+   "casual": {
+    "text": "Hampir empat puluh tahun. Saya kenal setiap dinding bangunan ini.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Cukup lama untuk tahu siapa yang pantas menjadi penghuni.",
+    "expr": "suspicious",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_register_no113": {
+     "text": "Buku itu hanya mencatat kamar yang berfungsi. 113 tidak berfungsi.",
+     "expr": "suspicious",
+     "trust": 0
+    }
+   },
+   "wrong_evidence": {
+    "text": "Pertanyaan yang aneh.",
+    "expr": "suspicious",
+    "trust": -1
+   }
+  }
+ ]
+}

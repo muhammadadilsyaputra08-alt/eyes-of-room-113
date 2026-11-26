@@ -1,0 +1,8 @@
+{
+  "appId": "com.eyesofroom113.game",
+  "appName": "Eyes of Room 113",
+  "webDir": "web",
+  "backgroundColor": "#0d0c12",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

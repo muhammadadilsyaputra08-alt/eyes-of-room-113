@@ -1,0 +1,898 @@
+{
+ "image": "eor113_atlas.png",
+ "size": {
+  "w": 512,
+  "h": 890
+ },
+ "scale_x4_image": "eor113_atlas_x4.png",
+ "frames": {
+  "ui_lock_digit_strip": {
+   "x": 1,
+   "y": 1,
+   "w": 16,
+   "h": 140
+  },
+  "ui_doc_page": {
+   "x": 18,
+   "y": 1,
+   "w": 102,
+   "h": 134
+  },
+  "ui_charfile_card": {
+   "x": 121,
+   "y": 1,
+   "w": 150,
+   "h": 102
+  },
+  "portrait_arthur_neutral": {
+   "x": 272,
+   "y": 1,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_arthur_suspicious": {
+   "x": 337,
+   "y": 1,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_arthur_blink": {
+   "x": 402,
+   "y": 1,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_arthur_talk": {
+   "x": 1,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_victor_neutral": {
+   "x": 66,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_victor_angry": {
+   "x": 131,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_victor_blink": {
+   "x": 196,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_victor_talk": {
+   "x": 261,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_marcus_neutral": {
+   "x": 326,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_marcus_angry": {
+   "x": 391,
+   "y": 142,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_marcus_blink": {
+   "x": 1,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_marcus_talk": {
+   "x": 66,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_evelyn_neutral": {
+   "x": 131,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_evelyn_watching": {
+   "x": 196,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_evelyn_blink": {
+   "x": 261,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_evelyn_talk": {
+   "x": 326,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_daniel_neutral": {
+   "x": 391,
+   "y": 223,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_daniel_nervous": {
+   "x": 1,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_daniel_blink": {
+   "x": 66,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_daniel_talk": {
+   "x": 131,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_elena_neutral": {
+   "x": 196,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_elena_afraid": {
+   "x": 261,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_elena_blink": {
+   "x": 326,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "portrait_elena_talk": {
+   "x": 391,
+   "y": 304,
+   "w": 64,
+   "h": 80
+  },
+  "logo_eyes_of_room_113": {
+   "x": 1,
+   "y": 385,
+   "w": 226,
+   "h": 80
+  },
+  "ui_evidence_panel": {
+   "x": 1,
+   "y": 466,
+   "w": 304,
+   "h": 76
+  },
+  "ui_inventory_panel": {
+   "x": 306,
+   "y": 466,
+   "w": 168,
+   "h": 76
+  },
+  "ui_inventory_detail_panel": {
+   "x": 1,
+   "y": 543,
+   "w": 128,
+   "h": 76
+  },
+  "puzzle_clock_face": {
+   "x": 130,
+   "y": 543,
+   "w": 74,
+   "h": 74
+  },
+  "ui_keypad": {
+   "x": 205,
+   "y": 543,
+   "w": 54,
+   "h": 72
+  },
+  "ui_lock_dial": {
+   "x": 260,
+   "y": 543,
+   "w": 58,
+   "h": 58
+  },
+  "ui_lock_body_3": {
+   "x": 319,
+   "y": 543,
+   "w": 82,
+   "h": 54
+  },
+  "board_photo_arthur": {
+   "x": 402,
+   "y": 543,
+   "w": 40,
+   "h": 50
+  },
+  "board_photo_victor": {
+   "x": 443,
+   "y": 543,
+   "w": 40,
+   "h": 50
+  },
+  "board_photo_marcus": {
+   "x": 1,
+   "y": 620,
+   "w": 40,
+   "h": 50
+  },
+  "board_photo_evelyn": {
+   "x": 42,
+   "y": 620,
+   "w": 40,
+   "h": 50
+  },
+  "board_photo_daniel": {
+   "x": 83,
+   "y": 620,
+   "w": 40,
+   "h": 50
+  },
+  "board_photo_elena": {
+   "x": 124,
+   "y": 620,
+   "w": 40,
+   "h": 50
+  },
+  "ui_magnifier_lens": {
+   "x": 165,
+   "y": 620,
+   "w": 50,
+   "h": 50
+  },
+  "ui_timeline_card": {
+   "x": 216,
+   "y": 620,
+   "w": 36,
+   "h": 46
+  },
+  "ui_timeline_track": {
+   "x": 1,
+   "y": 671,
+   "w": 288,
+   "h": 44
+  },
+  "ui_timeline_slot": {
+   "x": 290,
+   "y": 671,
+   "w": 34,
+   "h": 44
+  },
+  "puzzle_gear_large": {
+   "x": 325,
+   "y": 671,
+   "w": 42,
+   "h": 42
+  },
+  "ui_lock_wheel_window": {
+   "x": 368,
+   "y": 671,
+   "w": 18,
+   "h": 34
+  },
+  "puzzle_clock_hand_minute": {
+   "x": 387,
+   "y": 671,
+   "w": 8,
+   "h": 34
+  },
+  "board_tile": {
+   "x": 396,
+   "y": 671,
+   "w": 32,
+   "h": 32
+  },
+  "anim_peephole_0": {
+   "x": 429,
+   "y": 671,
+   "w": 32,
+   "h": 32
+  },
+  "anim_peephole_1": {
+   "x": 462,
+   "y": 671,
+   "w": 32,
+   "h": 32
+  },
+  "anim_peephole_2": {
+   "x": 1,
+   "y": 716,
+   "w": 32,
+   "h": 32
+  },
+  "anim_peephole_3": {
+   "x": 34,
+   "y": 716,
+   "w": 32,
+   "h": 32
+  },
+  "puzzle_gear_medium": {
+   "x": 67,
+   "y": 716,
+   "w": 32,
+   "h": 32
+  },
+  "puzzle_switch_on": {
+   "x": 100,
+   "y": 716,
+   "w": 22,
+   "h": 32
+  },
+  "board_polaroid": {
+   "x": 123,
+   "y": 716,
+   "w": 24,
+   "h": 30
+  },
+  "puzzle_switch_off": {
+   "x": 148,
+   "y": 716,
+   "w": 20,
+   "h": 30
+  },
+  "ui_hidden_slot": {
+   "x": 169,
+   "y": 716,
+   "w": 30,
+   "h": 30
+  },
+  "ui_evidence_slot": {
+   "x": 200,
+   "y": 716,
+   "w": 30,
+   "h": 30
+  },
+  "ui_evidence_slot_selected": {
+   "x": 231,
+   "y": 716,
+   "w": 30,
+   "h": 30
+  },
+  "ui_inventory_slot": {
+   "x": 262,
+   "y": 716,
+   "w": 30,
+   "h": 30
+  },
+  "ui_inventory_slot_selected": {
+   "x": 293,
+   "y": 716,
+   "w": 30,
+   "h": 30
+  },
+  "puzzle_eye_round": {
+   "x": 324,
+   "y": 716,
+   "w": 44,
+   "h": 28
+  },
+  "puzzle_eye_slit": {
+   "x": 369,
+   "y": 716,
+   "w": 44,
+   "h": 28
+  },
+  "puzzle_eye_cross": {
+   "x": 414,
+   "y": 716,
+   "w": 44,
+   "h": 28
+  },
+  "puzzle_eye_tri": {
+   "x": 459,
+   "y": 716,
+   "w": 44,
+   "h": 28
+  },
+  "puzzle_eye_blank": {
+   "x": 1,
+   "y": 749,
+   "w": 44,
+   "h": 28
+  },
+  "anim_eye_pulse_0": {
+   "x": 46,
+   "y": 749,
+   "w": 44,
+   "h": 28
+  },
+  "anim_eye_pulse_1": {
+   "x": 91,
+   "y": 749,
+   "w": 44,
+   "h": 28
+  },
+  "anim_eye_pulse_2": {
+   "x": 136,
+   "y": 749,
+   "w": 44,
+   "h": 28
+  },
+  "anim_eye_pulse_3": {
+   "x": 181,
+   "y": 749,
+   "w": 44,
+   "h": 28
+  },
+  "ui_lock_dial_knob": {
+   "x": 226,
+   "y": 749,
+   "w": 28,
+   "h": 28
+  },
+  "puzzle_clock_hand_hour": {
+   "x": 255,
+   "y": 749,
+   "w": 10,
+   "h": 28
+  },
+  "ui_audio_player_frame": {
+   "x": 266,
+   "y": 749,
+   "w": 176,
+   "h": 28
+  },
+  "item_old_brass_key": {
+   "x": 443,
+   "y": 749,
+   "w": 26,
+   "h": 26
+  },
+  "item_rusty_key": {
+   "x": 470,
+   "y": 749,
+   "w": 26,
+   "h": 26
+  },
+  "item_broken_watch": {
+   "x": 1,
+   "y": 778,
+   "w": 26,
+   "h": 26
+  },
+  "item_torn_photo_a": {
+   "x": 28,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_torn_photo_b": {
+   "x": 53,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_photo_complete": {
+   "x": 78,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_cassette_tape": {
+   "x": 103,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_maintenance_note": {
+   "x": 128,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_room_register": {
+   "x": 153,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_medical_record": {
+   "x": 178,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_code_paper": {
+   "x": 203,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_tape_recorder": {
+   "x": 228,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "item_arthur_notebook": {
+   "x": 253,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "fx_hotspot_ping_0": {
+   "x": 278,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "fx_hotspot_ping_1": {
+   "x": 303,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "fx_hotspot_ping_2": {
+   "x": 328,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "fx_hotspot_ping_3": {
+   "x": 353,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "puzzle_gear_small": {
+   "x": 378,
+   "y": 778,
+   "w": 24,
+   "h": 24
+  },
+  "icon_nav_notebook": {
+   "x": 403,
+   "y": 778,
+   "w": 22,
+   "h": 22
+  },
+  "ui_toast": {
+   "x": 1,
+   "y": 805,
+   "w": 168,
+   "h": 22
+  },
+  "icon_nav_explore": {
+   "x": 170,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_nav_inventory": {
+   "x": 191,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_nav_evidence_board": {
+   "x": 212,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_nav_character_files": {
+   "x": 233,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_nav_settings": {
+   "x": 254,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_approach_casual": {
+   "x": 275,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_approach_direct": {
+   "x": 296,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_approach_confront": {
+   "x": 317,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_skill_observation": {
+   "x": 338,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_skill_deduction": {
+   "x": 359,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_skill_psychology": {
+   "x": 380,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "icon_skill_memory": {
+   "x": 401,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "board_notecard": {
+   "x": 422,
+   "y": 805,
+   "w": 28,
+   "h": 20
+  },
+  "puzzle_gear_slot": {
+   "x": 451,
+   "y": 805,
+   "w": 20,
+   "h": 20
+  },
+  "ui_waveform_segment_0": {
+   "x": 472,
+   "y": 805,
+   "w": 32,
+   "h": 20
+  },
+  "ui_waveform_segment_1": {
+   "x": 1,
+   "y": 828,
+   "w": 32,
+   "h": 20
+  },
+  "ui_waveform_segment_2": {
+   "x": 34,
+   "y": 828,
+   "w": 32,
+   "h": 20
+  },
+  "ui_hud_topbar": {
+   "x": 67,
+   "y": 828,
+   "w": 320,
+   "h": 19
+  },
+  "cursor_inspect": {
+   "x": 388,
+   "y": 828,
+   "w": 18,
+   "h": 18
+  },
+  "ui_button_normal": {
+   "x": 407,
+   "y": 828,
+   "w": 72,
+   "h": 18
+  },
+  "ui_button_pressed": {
+   "x": 1,
+   "y": 849,
+   "w": 72,
+   "h": 18
+  },
+  "cursor_take": {
+   "x": 74,
+   "y": 849,
+   "w": 16,
+   "h": 16
+  },
+  "cursor_move": {
+   "x": 91,
+   "y": 849,
+   "w": 16,
+   "h": 16
+  },
+  "cursor_talk": {
+   "x": 108,
+   "y": 849,
+   "w": 16,
+   "h": 16
+  },
+  "icon_audio_play": {
+   "x": 125,
+   "y": 849,
+   "w": 16,
+   "h": 16
+  },
+  "icon_audio_pause": {
+   "x": 142,
+   "y": 849,
+   "w": 16,
+   "h": 16
+  },
+  "icon_audio_rewind": {
+   "x": 159,
+   "y": 849,
+   "w": 16,
+   "h": 16
+  },
+  "ui_audio_scrub_handle": {
+   "x": 176,
+   "y": 849,
+   "w": 10,
+   "h": 16
+  },
+  "ui_notebook_tab_normal": {
+   "x": 187,
+   "y": 849,
+   "w": 52,
+   "h": 16
+  },
+  "ui_notebook_tab_active": {
+   "x": 240,
+   "y": 849,
+   "w": 52,
+   "h": 16
+  },
+  "ui_nameplate": {
+   "x": 293,
+   "y": 849,
+   "w": 88,
+   "h": 14
+  },
+  "marker_contradiction": {
+   "x": 382,
+   "y": 849,
+   "w": 14,
+   "h": 14
+  },
+  "marker_support": {
+   "x": 397,
+   "y": 849,
+   "w": 14,
+   "h": 14
+  },
+  "stamp_evidence": {
+   "x": 412,
+   "y": 849,
+   "w": 60,
+   "h": 14
+  },
+  "stamp_lie": {
+   "x": 1,
+   "y": 868,
+   "w": 60,
+   "h": 14
+  },
+  "ui_timeline_marker": {
+   "x": 62,
+   "y": 868,
+   "w": 12,
+   "h": 14
+  },
+  "fx_glint_0": {
+   "x": 75,
+   "y": 868,
+   "w": 14,
+   "h": 14
+  },
+  "fx_glint_1": {
+   "x": 90,
+   "y": 868,
+   "w": 14,
+   "h": 14
+  },
+  "fx_glint_2": {
+   "x": 105,
+   "y": 868,
+   "w": 14,
+   "h": 14
+  },
+  "fx_glint_3": {
+   "x": 120,
+   "y": 868,
+   "w": 14,
+   "h": 14
+  },
+  "ui_toggle_off": {
+   "x": 135,
+   "y": 868,
+   "w": 28,
+   "h": 14
+  },
+  "ui_toggle_on": {
+   "x": 164,
+   "y": 868,
+   "w": 28,
+   "h": 14
+  },
+  "ui_slider_handle": {
+   "x": 193,
+   "y": 868,
+   "w": 8,
+   "h": 14
+  },
+  "ui_lock_shackle_cap": {
+   "x": 202,
+   "y": 868,
+   "w": 18,
+   "h": 12
+  },
+  "ui_doc_highlight": {
+   "x": 221,
+   "y": 868,
+   "w": 44,
+   "h": 12
+  },
+  "ui_hidden_found_check": {
+   "x": 266,
+   "y": 868,
+   "w": 12,
+   "h": 12
+  },
+  "ui_meter_frame": {
+   "x": 279,
+   "y": 868,
+   "w": 64,
+   "h": 8
+  },
+  "ui_slider_track": {
+   "x": 344,
+   "y": 868,
+   "w": 96,
+   "h": 8
+  },
+  "board_pin_red": {
+   "x": 441,
+   "y": 868,
+   "w": 7,
+   "h": 7
+  },
+  "board_pin_cyan": {
+   "x": 449,
+   "y": 868,
+   "w": 7,
+   "h": 7
+  },
+  "ui_meter_fill_trust": {
+   "x": 1,
+   "y": 883,
+   "w": 62,
+   "h": 6
+  },
+  "ui_meter_fill_xp": {
+   "x": 64,
+   "y": 883,
+   "w": 62,
+   "h": 6
+  },
+  "ui_meter_fill_alert": {
+   "x": 127,
+   "y": 883,
+   "w": 62,
+   "h": 6
+  },
+  "ui_doc_redact_bar": {
+   "x": 190,
+   "y": 883,
+   "w": 40,
+   "h": 6
+  }
+ }
+}

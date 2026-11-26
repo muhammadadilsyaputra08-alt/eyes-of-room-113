@@ -1,0 +1,115 @@
+{
+ "name": "Daniel Price",
+ "portrait": "portrait_daniel",
+ "location": "bg_daniel_room",
+ "trust_gate": 0,
+ "topics": [
+  {
+   "id": "cctv",
+   "question": "Mengapa Anda punya rekaman CCTV?",
+   "casual": {
+    "text": "Teknisi harus punya cadangan. Itu pekerjaan saya.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Gedung ini tidak aman. Aku memasangnya sendiri.",
+    "expr": "nervous",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_cctv_2145": {
+     "text": "Rekaman itu... ya, itu dari lorong belakang. Aku tidak memeriksanya.",
+     "expr": "nervous",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Aku sibuk.",
+    "expr": "nervous",
+    "trust": -1
+   }
+  },
+  {
+   "id": "deleted",
+   "question": "Mengapa sebagian rekaman terhapus?",
+   "casual": {
+    "text": "Kapasitas penuh. Ada yang kuhapus.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Tidak ada yang kuhapus sengaja!",
+    "expr": "nervous",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_cctv_deleted": {
+     "text": "Baik. Aku menghapus 4 menit. Seseorang memintaku. Aku tidak akan sebut siapa.",
+     "expr": "nervous",
+     "trust": 2,
+     "unlock": [
+      "co_daniel_footage"
+     ]
+    }
+   },
+   "wrong_evidence": {
+    "text": "Kau menuduhku?",
+    "expr": "nervous",
+    "trust": -1
+   }
+  },
+  {
+   "id": "night",
+   "question": "Apa yang Anda lihat pukul 21.45?",
+   "casual": {
+    "text": "Aku sedang bekerja. Layar monitor menyala semua.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Seseorang keluar lewat pintu belakang. Berpakaian gelap.",
+    "expr": "nervous",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_footprints": {
+     "text": "Dua orang. Aku baru sadar ada satu lagi yang lebih kecil.",
+     "expr": "neutral",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Aku sudah bilang.",
+    "expr": "nervous",
+    "trust": -1
+   }
+  },
+  {
+   "id": "work",
+   "question": "Anda bekerja untuk siapa?",
+   "casual": {
+    "text": "Freelance. Kadang untuk pemilik gedung.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Pak Arthur sesekali memintaku memperbaiki sistem.",
+    "expr": "nervous",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_observation_notes": {
+     "text": "Dia memintaku memasang kamera di lorong. Aku tak tahu untuk apa.",
+     "expr": "nervous",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Pertanyaan itu tidak penting.",
+    "expr": "nervous",
+    "trust": -1
+   }
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "map_image": "native/ui/ui_map_ashwood.png",
+ "coordinate_space": "320x180 (native)",
+ "nodes": [
+  {
+   "id": "exterior",
+   "label": "Eksterior Ashwood",
+   "floor": "G",
+   "background": "bg_exterior_night",
+   "extra_visuals": [
+    "bg_title_screen"
+   ],
+   "unlock_chapter": "Prolog",
+   "map_rect": [
+    22,
+    138,
+    49,
+    37
+   ],
+   "function": "Pembuka: tiba di Ashwood; latar layar judul",
+   "connections": [
+    "lobby",
+    "backyard"
+   ],
+   "state_notes": "Jendela 113 dipapani dengan cahaya cyan samar; jalur ke halaman belakang terbuka di Ch3.",
+   "hotspot_count": 0,
+   "assumption": false
+  },
+  {
+   "id": "lobby",
+   "label": "Lobby / Reception",
+   "floor": "1F",
+   "background": "bg_lobby",
+   "extra_visuals": [],
+   "unlock_chapter": "Prolog",
+   "map_rect": [
+    22,
+    66,
+    59,
+    57
+   ],
+   "function": "Interaksi dengan pemilik, informasi penghuni",
+   "connections": [
+    "exterior",
+    "admin_office",
+    "arthur_quarters",
+    "corridor_1f",
+    "stairs_2f"
+   ],
+   "state_notes": "Pintu ke ruang pribadi Arthur terkunci sampai Ch4.",
+   "hotspot_count": 7,
+   "assumption": false
+  },
+  {
+   "id": "admin_office",
+   "label": "Ruang Administrasi",
+   "floor": "1F",
+   "background": "bg_admin_office",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch1",
+   "map_rect": [
+    84,
+    66,
+    41,
+    27
+   ],
+   "function": "Arsip penyewa dan catatan lama",
+   "connections": [
+    "lobby"
+   ],
+   "state_notes": "Lemari arsip & laci terkunci sampai kombinasi/kunci ditemukan (Ch4); satu kunci hilang dari papan kunci.",
+   "hotspot_count": 6,
+   "assumption": false
+  },
+  {
+   "id": "arthur_quarters",
+   "label": "Ruang Pribadi Arthur",
+   "floor": "1F",
+   "background": "bg_arthur_quarters",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch4",
+   "map_rect": [
+    84,
+    96,
+    41,
+    27
+   ],
+   "function": "Masa lalu Arthur: ijazah, rekam medis, simbol mata",
+   "connections": [
+    "lobby"
+   ],
+   "state_notes": "Brankas & lemari instrumen terkunci; buku kecil memuat salah satu simbol mata.",
+   "hotspot_count": 6,
+   "assumption": false
+  },
+  {
+   "id": "corridor_1f",
+   "label": "Koridor Lantai 1",
+   "floor": "1F",
+   "background": "bg_corridor_1f",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch1",
+   "map_rect": [
+    128,
+    92,
+    123,
+    11
+   ],
+   "function": "Eksplorasi kamar dan petunjuk",
+   "connections": [
+    "lobby",
+    "room_101",
+    "room_102",
+    "room_103",
+    "room_104",
+    "room_105",
+    "storage_room",
+    "laundry",
+    "basement",
+    "backyard"
+   ],
+   "state_notes": "Pintu 105 tidak tercatat (terkunci sampai Ch5-6); pintu basement terkunci sampai Ch4.",
+   "hotspot_count": 6,
+   "assumption": false
+  },
+  {
+   "id": "room_101",
+   "label": "Kamar 101 — Evelyn Cross",
+   "floor": "1F",
+   "background": "bg_evelyn_room",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch2",
+   "map_rect": [
+    130,
+    68,
+    21,
+    21
+   ],
+   "function": "Investigasi penghuni: pengamat koridor",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Lubang intip aktif (anim_peephole) mulai Ch3; lukisan miring menyembunyikan simbol mata.",
+   "hotspot_count": 6,
+   "assumption": true
+  },
+  {
+   "id": "room_102",
+   "label": "Kamar 102 — Daniel Price",
+   "floor": "1F",
+   "background": "bg_daniel_room",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch2",
+   "map_rect": [
+    154,
+    68,
+    21,
+    21
+   ],
+   "function": "Investigasi penghuni: rekaman CCTV pribadi",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Rekaman 21.45 menjadi bukti utama; sebagian rekaman terhapus.",
+   "hotspot_count": 6,
+   "assumption": true
+  },
+  {
+   "id": "room_103",
+   "label": "Kamar 103 — Victor Hale",
+   "floor": "1F",
+   "background": "bg_victor_room",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch2",
+   "map_rect": [
+    178,
+    68,
+    21,
+    21
+   ],
+   "function": "Investigasi penghuni: pemabuk; 7 objek contoh point & click",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Laci terkunci terbuka dengan Old Brass Key.",
+   "hotspot_count": 8,
+   "assumption": true
+  },
+  {
+   "id": "room_104",
+   "label": "Kamar 104 — Marcus Reed",
+   "floor": "1F",
+   "background": "bg_marcus_room",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch2",
+   "map_rect": [
+    202,
+    68,
+    21,
+    21
+   ],
+   "function": "Investigasi penghuni: tertutup, selalu terkunci",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Hanya terbuka bila kepercayaan cukup (Psychology) atau setelah konfrontasi.",
+   "hotspot_count": 6,
+   "assumption": true
+  },
+  {
+   "id": "room_105",
+   "label": "Kamar 105 — kamar Elena (tidak tercatat)",
+   "floor": "1F",
+   "background": "bg_elena_room",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch5",
+   "map_rect": [
+    226,
+    68,
+    21,
+    21
+   ],
+   "function": "Bukti Elena pernah tinggal; pintu masuk ke ruang tersembunyi",
+   "connections": [
+    "corridor_1f",
+    "hidden_space"
+   ],
+   "state_notes": "Celah lemari menuju ruang tersembunyi baru berfungsi di Ch7.",
+   "hotspot_count": 8,
+   "assumption": true
+  },
+  {
+   "id": "laundry",
+   "label": "Ruang Laundry",
+   "floor": "1F",
+   "background": "bg_laundry",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch2",
+   "map_rect": [
+    190,
+    106,
+    61,
+    17
+   ],
+   "function": "Petunjuk dan interaksi karakter",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Mesin cuci 2 berisi petunjuk; saluran lantai menyimpan benda kecil.",
+   "hotspot_count": 7,
+   "assumption": false
+  },
+  {
+   "id": "storage_room",
+   "label": "Ruang Penyimpanan",
+   "floor": "1F",
+   "background": "bg_storage_room",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch4",
+   "map_rect": [
+    128,
+    106,
+    59,
+    17
+   ],
+   "function": "Menemukan dokumen lama",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Peti terkunci; lukisan bertumpuk memuat foto lama.",
+   "hotspot_count": 4,
+   "assumption": false
+  },
+  {
+   "id": "backyard",
+   "label": "Halaman Belakang",
+   "floor": "G",
+   "background": "bg_backyard",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch3",
+   "map_rect": [
+    256,
+    66,
+    57,
+    27
+   ],
+   "function": "Lokasi terakhir gadis terlihat",
+   "connections": [
+    "exterior",
+    "corridor_1f"
+   ],
+   "state_notes": "Tanah gembur dan jejak kaki; pintu belakang ke koridor.",
+   "hotspot_count": 5,
+   "assumption": false
+  },
+  {
+   "id": "vacant_rooms_2f",
+   "label": "Kamar kosong 106–112",
+   "floor": "2F",
+   "background": "bg_vacant_room_2f",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch2",
+   "map_rect": [
+    68,
+    12,
+    162,
+    15
+   ],
+   "function": "Kamar lantai dua yang ditinggalkan (dipakai ulang untuk 106–112)",
+   "connections": [
+    "corridor_2f"
+   ],
+   "state_notes": "Satu latar dipakai ulang; pintu 106–112 di koridor 2F menuju sini. Sebagian terkunci. Goresan hitungan & simbol mata di balik wallpaper.",
+   "hotspot_count": 5,
+   "assumption": false
+  },
+  {
+   "id": "stairs_2f",
+   "label": "Tangga ke Lantai 2",
+   "floor": "1F→2F",
+   "background": "bg_corridor_2f",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch1",
+   "map_rect": [
+    22,
+    12,
+    39,
+    41
+   ],
+   "function": "Penghubung lantai",
+   "connections": [
+    "lobby",
+    "corridor_2f"
+   ],
+   "state_notes": "Tanpa latar sendiri; transisi memakai koridor 2F.",
+   "hotspot_count": 0,
+   "assumption": false
+  },
+  {
+   "id": "corridor_2f",
+   "label": "Koridor Lantai 2",
+   "floor": "2F",
+   "background": "bg_corridor_2f",
+   "extra_visuals": [
+    "bg_corridor_2f_flicker_a",
+    "bg_corridor_2f_flicker_b",
+    "bg_corridor_2f_figure"
+   ],
+   "unlock_chapter": "Ch1",
+   "map_rect": [
+    64,
+    28,
+    187,
+    11
+   ],
+   "function": "Area utama menuju kamar 113",
+   "connections": [
+    "stairs_2f",
+    "room_113",
+    "vacant_rooms_2f"
+   ],
+   "state_notes": "Pintu 106–112 menuju `vacant_rooms_2f`. Kedip lampu mulai Ch3; frame 'figure' = jumpscare langka (maks. 1× per seri, saran Ch5).",
+   "hotspot_count": 4,
+   "assumption": false
+  },
+  {
+   "id": "room_113",
+   "label": "Kamar 113",
+   "floor": "2F",
+   "background": "bg_room113",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch5",
+   "map_rect": [
+    256,
+    12,
+    57,
+    41
+   ],
+   "function": "Misteri utama: ruang observasi",
+   "connections": [
+    "corridor_2f",
+    "hidden_space"
+   ],
+   "state_notes": "Dinding foto, lubang intip, syal Elena; kotak arsip dibuka dengan kombinasi 4 simbol mata.",
+   "hotspot_count": 7,
+   "assumption": false
+  },
+  {
+   "id": "basement",
+   "label": "Basement",
+   "floor": "B",
+   "background": "bg_basement",
+   "extra_visuals": [],
+   "unlock_chapter": "Ch4",
+   "map_rect": [
+    128,
+    138,
+    123,
+    37
+   ],
+   "function": "Mengungkap sejarah bangunan",
+   "connections": [
+    "corridor_1f"
+   ],
+   "state_notes": "Simbol mata di dinding; foto lama untuk secret ending ditemukan di sini.",
+   "hotspot_count": 5,
+   "assumption": false
+  },
+  {
+   "id": "hidden_space",
+   "label": "Ruang Tersembunyi (di balik dinding)",
+   "floor": "antar lantai",
+   "background": "bg_hidden_space",
+   "extra_visuals": [
+    "cg_behind_the_walls"
+   ],
+   "unlock_chapter": "Ch7",
+   "map_rect": [
+    256,
+    96,
+    57,
+    27
+   ],
+   "function": "Rahasia struktur apartemen; tempat Elena bersembunyi",
+   "connections": [
+    "room_105",
+    "room_113"
+   ],
+   "state_notes": "Hanya ada di Ch7; CG penampang mengungkap seluruh struktur.",
+   "hotspot_count": 5,
+   "assumption": false
+  }
+ ]
+}

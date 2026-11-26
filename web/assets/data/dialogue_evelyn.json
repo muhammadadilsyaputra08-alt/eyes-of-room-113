@@ -1,0 +1,125 @@
+{
+ "name": "Evelyn Cross",
+ "portrait": "portrait_evelyn",
+ "location": "bg_evelyn_room",
+ "trust_gate": 0,
+ "topics": [
+  {
+   "id": "peephole",
+   "question": "Anda sering mengintip lewat lubang pintu?",
+   "casual": {
+    "text": "Kebiasaan lama. Orang tua sepertiku suka melihat siapa yang lewat.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Aku hanya memastikan semua baik-baik saja.",
+    "expr": "watching",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_peephole_log": {
+     "text": "Catatan itu milikku. Aku bukan pengintip, aku pengingat.",
+     "expr": "watching",
+     "trust": 1
+    },
+    "ev_peephole_113": {
+     "text": "Lubang itu bukan lubangku. Aku tidak pernah masuk ke 113.",
+     "expr": "watching",
+     "trust": 0
+    }
+   },
+   "wrong_evidence": {
+    "text": "Anak muda, kau terlalu banyak bertanya.",
+    "expr": "watching",
+    "trust": -1
+   }
+  },
+  {
+   "id": "newspapers",
+   "question": "Mengapa menyimpan begitu banyak koran lama?",
+   "casual": {
+    "text": "Karena berita bisa hilang, tapi kertas tinggal.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Ada hal-hal yang tak boleh dilupakan.",
+    "expr": "watching",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_newspaper_clip": {
+     "text": "Kliping itu... aku menyimpannya bahkan sebelum ada yang melapor. Aku sudah punya firasat.",
+     "expr": "watching",
+     "trust": 2,
+     "unlock": [
+      "co_victor_evelyn"
+     ]
+    }
+   },
+   "wrong_evidence": {
+    "text": "Itu hanya koran.",
+    "expr": "watching",
+    "trust": -1
+   }
+  },
+  {
+   "id": "arthur",
+   "question": "Apa yang Anda tahu tentang kebiasaan Arthur?",
+   "casual": {
+    "text": "Dia ramah. Terlalu ramah.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Dia mencatat segala hal. Dia selalu membawa buku kecil itu.",
+    "expr": "watching",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_observation_notes": {
+     "text": "Kau menemukannya. Berarti kau sudah tahu: dia mengawasi kita semua.",
+     "expr": "watching",
+     "trust": 2
+    }
+   },
+   "wrong_evidence": {
+    "text": "Aku tidak mau bicara soal itu.",
+    "expr": "watching",
+    "trust": -1
+   }
+  },
+  {
+   "id": "elena",
+   "question": "Apakah Anda tahu di mana Elena?",
+   "casual": {
+    "text": "Seharusnya tanya Arthur.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Aku tidak tahu. Demi apa pun, aku tidak tahu.",
+    "expr": "watching",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_hidden_notes": {
+     "text": "...Dia aman. Itu yang bisa kukatakan. Dia memintaku diam.",
+     "expr": "watching",
+     "trust": 3
+    },
+    "ev_two_cups": {
+     "text": "Aku sering minum teh sendiri.",
+     "expr": "watching",
+     "trust": 0
+    }
+   },
+   "wrong_evidence": {
+    "text": "Cukup.",
+    "expr": "watching",
+    "trust": -1
+   }
+  }
+ ]
+}

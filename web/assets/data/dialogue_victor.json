@@ -1,0 +1,133 @@
+{
+ "name": "Victor Hale",
+ "portrait": "portrait_victor",
+ "location": "bg_victor_room",
+ "trust_gate": 0,
+ "topics": [
+  {
+   "id": "night",
+   "question": "Di mana Anda malam Elena menghilang?",
+   "casual": {
+    "text": "Tidur. Kamu pikir aku punya tempat lain?",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Sudah kubilang, aku tidak keluar kamar malam itu!",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_cctv_2145": {
+     "text": "...Itu bukan aku. Mungkin. Aku mabuk, ingatanku bolong.",
+     "expr": "angry",
+     "trust": 1,
+     "unlock": [
+      "co_victor_night"
+     ]
+    },
+    "ev_muddy_shoes": {
+     "text": "Itu... tanah dari taman. Aku keluar sebentar cari udara. Cuma itu.",
+     "expr": "angry",
+     "trust": 1
+    },
+    "ev_calendar_circle": {
+     "text": "Itu ulang tahun anakku. Jangan ganggu.",
+     "expr": "angry",
+     "trust": -1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Pergi sana.",
+    "expr": "angry",
+    "trust": -1
+   }
+  },
+  {
+   "id": "sounds",
+   "question": "Anda sering mendengar suara perempuan dari atas?",
+   "casual": {
+    "text": "Setiap malam. Kamu mungkin juga akan kalau tinggal di sini.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Lantai atas itu kosong. Tapi aku dengar, jelas, seperti orang menyanyi.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_radio_news": {
+     "text": "Itu radio. Bukan itu suaranya. Suaranya lebih dekat.",
+     "expr": "neutral",
+     "trust": 1
+    },
+    "ev_photo_back_text": {
+     "text": "Kamu membaca itu?! ...Ya, aku masih dengar. Aku tidak gila.",
+     "expr": "angry",
+     "trust": 1,
+     "unlock": [
+      "co_victor_evelyn"
+     ]
+    }
+   },
+   "wrong_evidence": {
+    "text": "Aku tidak butuh ceramahmu.",
+    "expr": "angry",
+    "trust": -1
+   }
+  },
+  {
+   "id": "marcus",
+   "question": "Bagaimana hubungan Anda dengan Marcus?",
+   "casual": {
+    "text": "Dia pembohong. Kriminal yang pura-pura tenang.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Jauhi dia. Jauhi dia kalau kau sayang nyawamu.",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_marcus_parole": {
+     "text": "Kau menemukan itu? Berarti kau tahu dia berbahaya.",
+     "expr": "neutral",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "Tanya orangnya sendiri.",
+    "expr": "angry",
+    "trust": -1
+   }
+  },
+  {
+   "id": "bottle",
+   "question": "Mengapa menyembunyikan botol di bawah meja?",
+   "casual": {
+    "text": "Kebiasaan. Dokter bilang aku harus berhenti.",
+    "expr": "neutral",
+    "trust": 0
+   },
+   "direct": {
+    "text": "Bukan urusanmu.",
+    "expr": "angry",
+    "trust": 0
+   },
+   "evidence": {
+    "ev_bottles": {
+     "text": "Baik, aku minum. Tapi aku tidak berbohong soal suara itu.",
+     "expr": "neutral",
+     "trust": 1
+    }
+   },
+   "wrong_evidence": {
+    "text": "...",
+    "expr": "angry",
+    "trust": -1
+   }
+  }
+ ]
+}
